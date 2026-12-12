@@ -1677,3 +1677,43 @@ a {
   }
 }
 
+.skill-steps {
+  margin: 0;
+  padding-left: 1.2rem;
+}
+
+.skill-steps li {
+  padding: 0.1rem 0;
+}
+
+.skill-steps li::marker {
+  color: var(--accent);
+  font-family: var(--mono);
+  font-size: 0.85em;
+}
+
+.skill-lead { margin: 0 0 0.4rem; }
+
+.skill-projects {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.35rem;
+  margin: 0.55rem 0 0;
+}
+
+.skill-projects span {
+  padding: 0.15rem 0.5rem;
+  color: var(--text);
+  border: 1px solid var(--line);
+  border-radius: 3px;
+  font-family: var(--mono);
+  font-size: 0.68rem;
+}
+
+.skill-projects .skill-projects-label {
+  padding-left: 0;
+  color: var(--accent);
+  border: 0;
+  letter-spacing: 0.06em;
+}
