@@ -3,17 +3,17 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="시스템, 네트워크, AI, 임베디드 프로젝트를 만드는 개발자 이명진의 포트폴리오입니다.">
+  <meta name="description" content="시스템, 네트워크, AI, 임베디드 프로젝트를 만드는 소프트웨어 엔지니어 이명진의 포트폴리오입니다.">
   <meta name="theme-color" content="#f6fbff">
   <meta property="og:type" content="website">
-  <meta property="og:title" content="이명진 | Developer Portfolio">
-  <meta property="og:description" content="안녕하세요, 개발자 이명진입니다.">
+  <meta property="og:title" content="이명진 | Software Engineer Portfolio">
+  <meta property="og:description" content="안녕하세요, 소프트웨어 엔지니어 이명진입니다. Hi, I'm Lee Myeongjin, a Software Engineer.">
   <meta property="og:image" content="og.png">
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="이명진 | Developer Portfolio">
+  <meta name="twitter:title" content="이명진 | Software Engineer Portfolio">
   <meta name="twitter:description" content="Systems · Networking · AI · Embedded">
   <meta name="twitter:image" content="og.png">
-  <title>이명진 | Developer Portfolio</title>
+  <title>이명진 | Software Engineer Portfolio</title>
   <script>
     try {
       if (localStorage.getItem('theme') === 'dark') document.documentElement.dataset.theme = 'dark';
@@ -32,7 +32,6 @@
       <span>PORTFOLIO</span>
     </a>
     <nav class="nav-links" aria-label="주요 메뉴">
-      <a href="#about">About</a>
       <a href="#projects">Project</a>
       <a href="#skills">Skill</a>
       <a href="#contact">Contact</a>
@@ -47,64 +46,45 @@
     <section class="hero" id="home">
       <div class="hero-glow" aria-hidden="true"></div>
       <div class="hero-copy">
-        <p class="eyebrow"><span></span> Developer Portfolio · 2026</p>
-        <h1>안녕하세요,<br><strong>개발자 이명진</strong>입니다.</h1>
-        <p class="hero-description">
-          호기심을 코드로 풀어내는 개발자입니다.<br>
-          C/C++, C#, Python으로 네트워크부터 AI와 임베디드까지 즐겁게 만들어가고 있습니다.
-        </p>
+        <p class="eyebrow"><span></span> Software Engineer Portfolio · 2026</p>
+        <h1>안녕하세요,<br><strong>소프트웨어 엔지니어</strong><br>이명진입니다.</h1>
+        <p class="hero-en" lang="en">Hi, I'm <strong>Lee Myeongjin</strong>, a Software Engineer.</p>
+        <dl class="profile-list hero-profile" aria-label="연락처">
+          <div><dt>Name</dt><dd>이명진</dd></div>
+          <div><dt>Email</dt><dd><a href="mailto:lmz980806@gmail.com" data-copy-email="lmz980806@gmail.com" title="클릭하여 이메일 복사">lmz980806@gmail.com</a></dd></div>
+          <div><dt>Blog</dt><dd><a href="https://marin0806.tistory.com/" target="_blank" rel="noopener noreferrer">marin0806.tistory.com <span aria-hidden="true">↗</span></a></dd></div>
+        </dl>
         <div class="hero-actions">
           <a class="button button-primary" href="#projects">프로젝트 살펴보기 <span aria-hidden="true">↘</span></a>
           <a class="button button-ghost" href="https://marin0806.tistory.com/" target="_blank" rel="noopener noreferrer">기술 블로그 <span aria-hidden="true">↗</span></a>
         </div>
       </div>
 
-      <aside class="hero-panel" aria-label="개발 분야">
+      <aside class="hero-panel" aria-label="소프트웨어 엔지니어 프로필 요약">
         <div class="panel-top">
-          <span class="status-dot"></span>
+          <span class="status-dot" aria-hidden="true"></span>
           <span>PROFILE / MJ</span>
-          <span class="panel-index">01</span>
+          <span class="panel-index">2026</span>
         </div>
-        <div class="code-window" aria-hidden="true">
-          <p><span class="code-key">const</span> developer = {</p>
-          <p class="indent"><span class="code-name">name</span>: <span class="code-value">"이명진"</span>,</p>
-          <p class="indent"><span class="code-name">focus</span>: [</p>
-          <p class="indent-2"><span class="code-value">"Systems"</span>, <span class="code-value">"AI"</span>,</p>
-          <p class="indent-2"><span class="code-value">"Network"</span>, <span class="code-value">"Embedded"</span></p>
-          <p class="indent">],</p>
-          <p class="indent"><span class="code-name">projects</span>: <span class="code-number">7</span></p>
-          <p>};</p>
-        </div>
-        <div class="skill-row" aria-label="주요 기술">
-          <span>C / C++</span><span>C# / .NET</span><span>Python</span><span>Qt</span>
-        </div>
-      </aside>
-    </section>
-
-    <section class="about section-shell" id="about">
-      <div class="section-heading">
-        <p class="section-number">01 / ABOUT</p>
-        <h2>I am</h2>
-      </div>
-      <div class="about-content">
-        <p>
-          화면에 보이는 기능뿐 아니라 데이터가 흐르는 과정과 장치가 반응하는 순간까지 고민합니다.
-          서버·클라이언트 통신, 데스크톱 UI, 데이터베이스, 영상 인식과 하드웨어 제어를 연결하며
-          하나의 완성된 시스템을 만드는 경험을 쌓고 있습니다.
-        </p>
-        <dl class="profile-list">
-          <div><dt>Name</dt><dd>이명진</dd></div>
-          <div><dt>Email</dt><dd><a href="mailto:lmz980806@gmail.com" data-copy-email="lmz980806@gmail.com" title="클릭하여 이메일 복사">lmz980806@gmail.com</a></dd></div>
-          <div><dt>Blog</dt><dd><a href="https://marin0806.tistory.com/" target="_blank" rel="noopener noreferrer">marin0806.tistory.com <span aria-hidden="true">↗</span></a></dd></div>
+        <dl class="panel-stats">
+          <div><dt>Projects</dt><dd>10</dd></div>
+          <div><dt>Work</dt><dd>03</dd></div>
+          <div><dt>Languages</dt><dd>05</dd></div>
         </dl>
-      </div>
+        <ul class="panel-focus" aria-label="기술 프로필">
+          <li><span class="focus-key">Language</span><span class="focus-desc">C · C++ · C# · Python · Java</span></li>
+          <li><span class="focus-key">Framework</span><span class="focus-desc">MFC · WPF · Qt · WinForms</span></li>
+          <li><span class="focus-key">Network</span><span class="focus-desc">TCP · UDP · SharedFileSystem</span></li>
+          <li><span class="focus-key">AI</span><span class="focus-desc">Local LLM · Open LLM · AI Agent</span></li>
+          <li><span class="focus-key">SCM</span><span class="focus-desc">Git · Fork (Git Client)</span></li>
+        </ul>
+      </aside>
     </section>
 
     <section class="projects-section section-shell" id="projects">
       <div class="section-heading projects-heading">
         <div>
-          <p class="section-number">02 / SELECTED PROJECTS</p>
-          <h2>Project</h2>
+          <h2 class="section-title"><span class="section-index">01 /</span> PROJECTS</h2>
         </div>
         <p class="project-count"><strong>07</strong> Projects</p>
       </div>
@@ -260,8 +240,7 @@
 
     <section class="skills-section section-shell" id="skills">
       <div class="section-heading">
-        <p class="section-number">03 / SKILLS</p>
-        <h2>Skill</h2>
+        <h2 class="section-title"><span class="section-index">02 /</span> SKILLS</h2>
       </div>
       <div class="skill-content">
         <div class="tab-list" role="tablist" aria-label="기술 분류">
@@ -396,8 +375,7 @@
 
   <footer class="footer" id="contact">
     <div class="footer-inner">
-      <p class="section-number">04 / CONTACT</p>
-      <h2>For Contact</h2>
+      <h2 class="section-title"><span class="section-index">03 /</span> CONTACT ME</h2>
       <div class="footer-links">
         <a href="mailto:lmz980806@gmail.com" data-copy-email="lmz980806@gmail.com" title="클릭하여 이메일 복사">lmz980806@gmail.com <span aria-hidden="true">⧉</span></a>
         <a href="https://marin0806.tistory.com/" target="_blank" rel="noopener noreferrer">Tistory Blog <span aria-hidden="true">↗</span></a>
