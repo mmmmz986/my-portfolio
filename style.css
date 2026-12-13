@@ -652,11 +652,30 @@ a {
 }
 
 .skill-list dt {
+  display: flex;
+  gap: 0.6rem;
+  align-items: flex-start;
   color: var(--accent);
   font-family: var(--mono);
   font-size: 0.76rem;
   font-weight: 500;
   letter-spacing: 0.04em;
+}
+
+.skill-list dt > span {
+  padding-top: 0.2rem;
+  overflow-wrap: anywhere;
+}
+
+.skill-icon {
+  flex: none;
+  width: 22px;
+  height: 22px;
+  object-fit: contain;
+}
+
+[data-theme="dark"] .skill-icon--invert {
+  filter: invert(1);
 }
 
 .skill-list dd {
