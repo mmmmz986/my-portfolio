@@ -1851,10 +1851,61 @@
             <p class="project-type">PYTHON · CONSOLE APPLICATION</p>
             <h3>PC-Kiosk</h3>
             <p>PC방 회원·비회원 로그인부터 시간 충전, 음식 주문, 장바구니와 결제까지 구현한 콘솔 키오스크 시뮬레이터입니다.</p>
-            <figure class="project-preview">
-              <img src="assets/pc-kiosk-login.png" alt="PC-Kiosk 콘솔 로그인 화면">
-              <figcaption>회원·비회원 로그인을 선택할 수 있는 PC-Kiosk 시작 화면</figcaption>
-            </figure>
+            <div class="tab-list tab-list--sub" role="tablist" aria-label="PC-Kiosk 상세 보기">
+              <button class="tab is-active" type="button" role="tab" id="tab-kk-flow" aria-controls="panel-kk-flow" aria-selected="true">흐름도</button>
+              <button class="tab" type="button" role="tab" id="tab-kk-ui" aria-controls="panel-kk-ui" aria-selected="false" tabindex="-1">화면</button>
+            </div>
+            <div class="card-panel" role="tabpanel" id="panel-kk-flow" aria-labelledby="tab-kk-flow">
+              <figure class="project-preview project-diagram">
+                <svg viewBox="0 0 720 312" role="img" aria-labelledby="dg-kk-title">
+                  <title id="dg-kk-title">PC-Kiosk 흐름도: 회원 또는 비회원 좌석으로 로그인한 뒤 메인 화면에서 시간 충전이나 음식 주문을 고릅니다. 음식 주문은 카테고리·메뉴 선택, 옵션·수량 입력, 장바구니 추가·삭제 순으로 진행되고, 두 흐름 모두 현금·신용카드·카카오페이 결제를 거쳐 주문 번호를 발급한 뒤 로그인 화면으로 돌아갑니다.</title>
+                  <defs><marker id="dg-kk-arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path class="d-arrow-head" d="M0 0L10 5L0 10z"/></marker></defs>
+                  <rect class="d-box" x="16" y="40" width="160" height="190" rx="8"/>
+                  <text class="d-title" x="96" y="64">로그인</text>
+                  <rect class="d-chip" x="28" y="84" width="136" height="30" rx="4"/><text class="d-label" x="96" y="99">회원 · user_db</text>
+                  <rect class="d-chip" x="28" y="134" width="136" height="30" rx="4"/><text class="d-label" x="96" y="149">비회원 · 좌석 1~50</text>
+                  <text class="d-sub" x="96" y="200">불일치 · 범위 밖 → 재입력</text>
+
+                  <rect class="d-box" x="206" y="100" width="108" height="70" rx="8"/>
+                  <text class="d-title" x="260" y="124">메인 화면</text>
+                  <text class="d-sub" x="260" y="148">충전 · 주문 선택</text>
+
+                  <rect class="d-box" x="346" y="40" width="190" height="70" rx="8"/>
+                  <text class="d-title" x="441" y="62">시간 충전</text>
+                  <text class="d-sub" x="441" y="88">rate_plan_db 요금제 선택</text>
+
+                  <rect class="d-box d-box--accent" x="346" y="126" width="190" height="150" rx="8"/>
+                  <text class="d-title" x="441" y="148">음식 주문</text>
+                  <rect class="d-chip" x="360" y="164" width="162" height="28" rx="4"/><text class="d-label" x="441" y="178">카테고리 · 메뉴 선택</text>
+                  <rect class="d-chip" x="360" y="200" width="162" height="28" rx="4"/><text class="d-label" x="441" y="214">옵션 · 수량 → 금액</text>
+                  <rect class="d-chip" x="360" y="236" width="162" height="28" rx="4"/><text class="d-label" x="441" y="250">장바구니 추가 · 삭제</text>
+                  <path class="d-arrow" d="M441 192V198" marker-end="url(#dg-kk-arrow)"/>
+                  <path class="d-arrow" d="M441 228V234" marker-end="url(#dg-kk-arrow)"/>
+
+                  <rect class="d-box" x="570" y="40" width="134" height="200" rx="8"/>
+                  <text class="d-title" x="637" y="62">결제</text>
+                  <rect class="d-chip" x="584" y="80" width="106" height="28" rx="4"/><text class="d-label" x="637" y="94">현금</text>
+                  <rect class="d-chip" x="584" y="116" width="106" height="28" rx="4"/><text class="d-label" x="637" y="130">신용카드</text>
+                  <rect class="d-chip" x="584" y="152" width="106" height="28" rx="4"/><text class="d-label" x="637" y="166">카카오페이</text>
+                  <rect class="d-chip d-chip--strong" x="584" y="196" width="106" height="28" rx="4"/><text class="d-code" x="637" y="210">ORD0001</text>
+
+                  <path class="d-arrow" d="M176 135H204" marker-end="url(#dg-kk-arrow)"/>
+                  <path class="d-arrow" d="M314 135C330 135 330 75 344 75" marker-end="url(#dg-kk-arrow)"/>
+                  <path class="d-arrow" d="M314 135C330 135 330 200 344 200" marker-end="url(#dg-kk-arrow)"/>
+                  <path class="d-arrow" d="M536 75H568" marker-end="url(#dg-kk-arrow)"/>
+                  <path class="d-arrow" d="M536 200H568" marker-end="url(#dg-kk-arrow)"/>
+                  <path class="d-arrow" d="M637 240V288H96V232" marker-end="url(#dg-kk-arrow)"/>
+                  <text class="d-edge" x="366" y="302">결제 완료 · 취소 → 로그인 화면 복귀</text>
+                </svg>
+                <figcaption>이용 흐름도 — 로그인 → 메인 → 시간 충전 / 음식 주문 → 결제 → 주문 번호 발급 후 로그인 복귀</figcaption>
+              </figure>
+            </div>
+            <div class="card-panel" role="tabpanel" id="panel-kk-ui" aria-labelledby="tab-kk-ui" hidden>
+              <figure class="project-preview">
+                <img src="assets/pc-kiosk-login.png" alt="PC-Kiosk 콘솔 로그인 화면">
+                <figcaption>회원·비회원 로그인을 선택할 수 있는 PC-Kiosk 시작 화면</figcaption>
+              </figure>
+            </div>
             <div class="tags"><span>Python</span><span>CLI</span><span>UX Flow</span></div>
           </div>
           <a class="project-link" href="https://github.com/mmmmz986/PC-Kiosk" target="_blank" rel="noopener noreferrer" aria-label="PC-Kiosk GitHub 저장소 열기">GitHub <span aria-hidden="true">↗</span></a>
@@ -1866,10 +1917,63 @@
             <p class="project-type">C · TERMINAL GAME</p>
             <h3>DICE-RPG</h3>
             <p>주사위 판정, 직업별 원정대, 무작위 이벤트와 5개 던전으로 구성한 Linux 터미널 로그라이크 RPG입니다.</p>
-            <figure class="project-preview project-preview--dice">
-              <img src="assets/dice-rpg-title.png" alt="DICE-RPG 콘솔 시작 화면">
-              <figcaption>ASCII 아트로 구성한 DICE-RPG 시작 화면</figcaption>
-            </figure>
+            <div class="tab-list tab-list--sub" role="tablist" aria-label="DICE-RPG 상세 보기">
+              <button class="tab is-active" type="button" role="tab" id="tab-dr-flow" aria-controls="panel-dr-flow" aria-selected="true">흐름도</button>
+              <button class="tab" type="button" role="tab" id="tab-dr-ui" aria-controls="panel-dr-ui" aria-selected="false" tabindex="-1">화면</button>
+            </div>
+            <div class="card-panel" role="tabpanel" id="panel-dr-flow" aria-labelledby="tab-dr-flow">
+              <figure class="project-preview project-diagram">
+                <svg viewBox="0 0 720 316" role="img" aria-labelledby="dg-dr-title">
+                  <title id="dg-dr-title">DICE-RPG 흐름도: 마을의 길드·상점·치유소에서 원정대를 정비하고 던전 입구에서 층을 골라 입장합니다. 던전은 입장할 때마다 몬스터 5개와 이벤트 3개를 무작위로 배치하고, 몬스터를 만나면 d20 명중, 치명타, 적 반격 d6 순으로 주사위 전투를 진행합니다. 승리하면 골드와 전리품을 얻고, 보스를 처치하면 다음 층이 열린 뒤 마을로 돌아옵니다.</title>
+                  <defs><marker id="dg-dr-arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path class="d-arrow-head" d="M0 0L10 5L0 10z"/></marker></defs>
+                  <rect class="d-box" x="16" y="30" width="178" height="220" rx="8"/>
+                  <text class="d-title" x="105" y="52">마을</text>
+                  <rect class="d-chip" x="30" y="70" width="150" height="28" rx="4"/><text class="d-label" x="105" y="84">길드 · 고용 · 강화</text>
+                  <rect class="d-chip" x="30" y="106" width="150" height="28" rx="4"/><text class="d-label" x="105" y="120">상점 · 포션 · 전리품</text>
+                  <rect class="d-chip" x="30" y="142" width="150" height="28" rx="4"/><text class="d-label" x="105" y="156">치유소 · HP 회복</text>
+                  <rect class="d-chip d-chip--strong" x="30" y="178" width="150" height="28" rx="4"/><text class="d-label" x="105" y="192">던전 입구 · 층 선택</text>
+                  <text class="d-sub" x="105" y="228">W/A/S/D 타일 이동</text>
+
+                  <rect class="d-box d-box--accent" x="236" y="30" width="178" height="220" rx="8"/>
+                  <text class="d-title" x="325" y="52">던전 1~5층</text>
+                  <rect class="d-chip" x="250" y="70" width="150" height="28" rx="4"/><text class="d-label" x="325" y="84">몬스터 5 · 이벤트 3</text>
+                  <rect class="d-chip" x="250" y="106" width="150" height="28" rx="4"/><text class="d-label" x="325" y="120">상자 · 함정 · 수정구</text>
+                  <rect class="d-chip" x="250" y="142" width="150" height="28" rx="4"/><text class="d-label" x="325" y="156">텐트 휴식 · HP +10</text>
+                  <rect class="d-chip d-chip--strong" x="250" y="178" width="150" height="28" rx="4"/><text class="d-label" x="325" y="192">보스맵 진입</text>
+                  <text class="d-sub" x="325" y="228">입장마다 무작위 재배치</text>
+
+                  <rect class="d-box" x="456" y="30" width="248" height="150" rx="8"/>
+                  <text class="d-title" x="580" y="52">주사위 전투 (턴제)</text>
+                  <rect class="d-chip" x="470" y="66" width="220" height="28" rx="4"/><text class="d-label" x="580" y="80">d20 + 명중 ≥ 난이도 → 명중</text>
+                  <rect class="d-chip" x="470" y="100" width="220" height="28" rx="4"/><text class="d-label" x="580" y="114">치명타 판정 → 피해 ×2</text>
+                  <rect class="d-chip" x="470" y="134" width="220" height="28" rx="4"/><text class="d-label" x="580" y="148">적 반격 · 회피 판정 → d6</text>
+
+                  <rect class="d-box" x="456" y="204" width="118" height="56" rx="8"/>
+                  <text class="d-title" x="515" y="224">승리</text>
+                  <text class="d-sub" x="515" y="244">골드 · 전리품 40%</text>
+                  <rect class="d-box d-box--accent" x="586" y="204" width="118" height="56" rx="8"/>
+                  <text class="d-title" x="645" y="224">보스 처치</text>
+                  <text class="d-sub d-sub--accent" x="645" y="244">다음 층 해금</text>
+
+                  <path class="d-arrow" d="M194 192H234" marker-end="url(#dg-dr-arrow)"/>
+                  <text class="d-edge" x="214" y="178">입장</text>
+                  <path class="d-arrow" d="M414 105H454" marker-end="url(#dg-dr-arrow)"/>
+                  <text class="d-edge" x="434" y="92">조우</text>
+                  <path class="d-arrow" d="M515 180V202" marker-end="url(#dg-dr-arrow)"/>
+                  <path class="d-arrow" d="M645 180V202" marker-end="url(#dg-dr-arrow)"/>
+                  <path class="d-arrow" d="M456 232H416" marker-end="url(#dg-dr-arrow)"/>
+                  <path class="d-arrow" d="M645 260V290H105V252" marker-end="url(#dg-dr-arrow)"/>
+                  <text class="d-edge" x="375" y="304">1~4층 클리어 · 전멸(골드 1/2 손실) → 마을 귀환 · 5층 보스 처치 시 게임 클리어</text>
+                </svg>
+                <figcaption>게임 흐름도 — 마을 정비 → 던전 탐험 → 주사위 전투 → 보스 처치 · 다음 층 해금</figcaption>
+              </figure>
+            </div>
+            <div class="card-panel" role="tabpanel" id="panel-dr-ui" aria-labelledby="tab-dr-ui" hidden>
+              <figure class="project-preview project-preview--dice">
+                <img src="assets/dice-rpg-title.png" alt="DICE-RPG 콘솔 시작 화면">
+                <figcaption>ASCII 아트로 구성한 DICE-RPG 시작 화면</figcaption>
+              </figure>
+            </div>
             <div class="tags"><span>C</span><span>Game Logic</span><span>Linux</span></div>
           </div>
           <a class="project-link" href="https://github.com/mmmmz986/DICE-RPG" target="_blank" rel="noopener noreferrer" aria-label="DICE-RPG GitHub 저장소 열기">GitHub <span aria-hidden="true">↗</span></a>
@@ -1881,6 +1985,63 @@
             <p class="project-type">QT · TCP MULTIPLAYER</p>
             <h3>LiarGame</h3>
             <p>회원·채팅·게임방·투표 시스템과 서버 주도 게임 진행을 구현한 Qt 기반 멀티플레이 라이어 게임입니다.</p>
+            <div class="tab-list tab-list--sub" role="tablist" aria-label="LiarGame 상세 보기">
+              <button class="tab is-active" type="button" role="tab" id="tab-lg-flow" aria-controls="panel-lg-flow" aria-selected="true">흐름도</button>
+              <button class="tab" type="button" role="tab" id="tab-lg-ui" aria-controls="panel-lg-ui" aria-selected="false" tabindex="-1">화면</button>
+            </div>
+            <div class="card-panel" role="tabpanel" id="panel-lg-flow" aria-labelledby="tab-lg-flow">
+              <figure class="project-preview project-diagram">
+                <svg viewBox="0 0 720 396" role="img" aria-labelledby="dg-lg-title">
+                  <title id="dg-lg-title">LiarGame 구조도: 여러 Qt 클라이언트가 TCP 9806 포트로 JSON 패킷을 주고받으며 Qt 서버에 접속합니다. 서버는 요청 type에 따라 계정, 방, 게임 처리로 분기하고 QMYSQL로 users, rooms, room_members, game_states 테이블을 관리합니다. 게임은 서버 주도로 라이어 지정, 턴제 힌트 3라운드, 라이어 정답 입력, 전체 투표, 승패 판정 순으로 진행되며 투표가 동률이면 다음 라운드를 다시 시작합니다.</title>
+                  <defs><marker id="dg-lg-arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path class="d-arrow-head" d="M0 0L10 5L0 10z"/></marker></defs>
+                  <rect class="d-box" x="16" y="30" width="170" height="210" rx="8"/>
+                  <text class="d-title" x="101" y="52">Qt Client ×N</text>
+                  <rect class="d-chip" x="30" y="70" width="142" height="28" rx="4"/><text class="d-label" x="101" y="84">로그인 · 회원가입</text>
+                  <rect class="d-chip" x="30" y="106" width="142" height="28" rx="4"/><text class="d-label" x="101" y="120">로비 · 대기실 채팅</text>
+                  <rect class="d-chip" x="30" y="142" width="142" height="28" rx="4"/><text class="d-label" x="101" y="156">힌트 채팅 · 투표</text>
+                  <text class="d-sub" x="101" y="206">한 윈도우에서 화면 전환</text>
+
+                  <rect class="d-box d-box--accent" x="262" y="30" width="220" height="210" rx="8"/>
+                  <text class="d-title" x="372" y="52">Qt Server</text>
+                  <rect class="d-chip d-chip--strong" x="276" y="66" width="192" height="28" rx="4"/><text class="d-code" x="372" y="80">HandleRequestByClient</text>
+                  <rect class="d-chip" x="276" y="102" width="192" height="28" rx="4"/><text class="d-label" x="372" y="116">계정 · SHA-256 해시</text>
+                  <rect class="d-chip" x="276" y="138" width="192" height="28" rx="4"/><text class="d-label" x="372" y="152">방 · 생성 · 입장 · 퇴장</text>
+                  <rect class="d-chip" x="276" y="174" width="192" height="28" rx="4"/><text class="d-label" x="372" y="188">게임 상태 머신</text>
+                  <text class="d-sub" x="372" y="222">소켓 ↔ 사용자 매핑 (메모리)</text>
+
+                  <rect class="d-box" x="546" y="30" width="158" height="210" rx="8"/>
+                  <text class="d-title" x="625" y="52">MySQL</text>
+                  <rect class="d-chip" x="558" y="70" width="134" height="28" rx="4"/><text class="d-code" x="625" y="84">users</text>
+                  <rect class="d-chip" x="558" y="106" width="134" height="28" rx="4"/><text class="d-code" x="625" y="120">rooms</text>
+                  <rect class="d-chip" x="558" y="142" width="134" height="28" rx="4"/><text class="d-code" x="625" y="156">room_members</text>
+                  <rect class="d-chip" x="558" y="178" width="134" height="28" rx="4"/><text class="d-code" x="625" y="192">game_states</text>
+
+                  <path class="d-arrow" d="M186 135H260" marker-start="url(#dg-lg-arrow)" marker-end="url(#dg-lg-arrow)"/>
+                  <text class="d-edge d-edge--strong" x="224" y="122">TCP :9806</text>
+                  <text class="d-edge" x="224" y="150">JSON 패킷</text>
+                  <path class="d-arrow" d="M482 135H544" marker-start="url(#dg-lg-arrow)" marker-end="url(#dg-lg-arrow)"/>
+                  <text class="d-edge d-edge--strong" x="513" y="122">QMYSQL</text>
+
+                  <rect class="d-box" x="16" y="268" width="688" height="118" rx="8"/>
+                  <text class="d-title" x="360" y="288">게임 진행 (서버 주도)</text>
+                  <rect class="d-chip" x="30" y="308" width="116" height="30" rx="4"/><text class="d-label" x="88" y="323">라이어 무작위 지정</text>
+                  <rect class="d-chip" x="166" y="308" width="116" height="30" rx="4"/><text class="d-label" x="224" y="323">턴제 힌트 3라운드</text>
+                  <rect class="d-chip" x="302" y="308" width="116" height="30" rx="4"/><text class="d-label" x="360" y="323">라이어 정답 입력</text>
+                  <rect class="d-chip" x="438" y="308" width="116" height="30" rx="4"/><text class="d-label" x="496" y="323">전체 투표</text>
+                  <rect class="d-chip d-chip--strong" x="574" y="308" width="116" height="30" rx="4"/><text class="d-label" x="632" y="323">승패 판정</text>
+                  <path class="d-arrow" d="M146 323H164" marker-end="url(#dg-lg-arrow)"/>
+                  <path class="d-arrow" d="M282 323H300" marker-end="url(#dg-lg-arrow)"/>
+                  <path class="d-arrow" d="M418 323H436" marker-end="url(#dg-lg-arrow)"/>
+                  <path class="d-arrow" d="M554 323H572" marker-end="url(#dg-lg-arrow)"/>
+                  <path class="d-arrow" d="M496 338V356H224V340" marker-end="url(#dg-lg-arrow)"/>
+                  <text class="d-edge" x="360" y="370">동률 → 다음 라운드</text>
+                  <path class="d-arrow" d="M372 240V266" marker-end="url(#dg-lg-arrow)"/>
+                  <text class="d-code" x="418" y="253">start_game</text>
+                </svg>
+                <figcaption>시스템 구조도 — Qt 클라이언트 ↔ TCP :9806 ↔ Qt 서버 ↔ MySQL, 서버가 게임 진행을 주도</figcaption>
+              </figure>
+            </div>
+            <div class="card-panel" role="tabpanel" id="panel-lg-ui" aria-labelledby="tab-lg-ui" hidden>
             <div class="project-gallery project-gallery--three">
               <figure class="project-preview project-preview--liar-game">
                 <img src="assets/liar-game-login.png" alt="LiarGame 로그인 화면">
@@ -1895,6 +2056,7 @@
                 <figcaption>채팅과 참여자 목록을 함께 보여주는 게임 진행 화면</figcaption>
               </figure>
             </div>
+            </div>
             <div class="tags"><span>C++</span><span>Qt 6</span><span>TCP</span><span>MySQL</span></div>
           </div>
           <a class="project-link" href="https://github.com/mmmmz986/LiarGame" target="_blank" rel="noopener noreferrer" aria-label="LiarGame GitHub 저장소 열기">GitHub <span aria-hidden="true">↗</span></a>
@@ -1906,6 +2068,63 @@
             <p class="project-type">VISION · EMBEDDED</p>
             <h3>SmartHome</h3>
             <p>Qt와 OpenCV 얼굴 인식 결과를 Bluetooth·Serial 통신으로 Arduino 도어락과 연결한 스마트홈 프로토타입입니다.</p>
+            <div class="tab-list tab-list--sub" role="tablist" aria-label="SmartHome 상세 보기">
+              <button class="tab is-active" type="button" role="tab" id="tab-sh-flow" aria-controls="panel-sh-flow" aria-selected="true">흐름도</button>
+              <button class="tab" type="button" role="tab" id="tab-sh-ui" aria-controls="panel-sh-ui" aria-selected="false" tabindex="-1">화면</button>
+            </div>
+            <div class="card-panel" role="tabpanel" id="panel-sh-flow" aria-labelledby="tab-sh-flow">
+              <figure class="project-preview project-diagram">
+                <svg viewBox="0 0 720 330" role="img" aria-labelledby="dg-sh-title">
+                  <title id="dg-sh-title">SmartHome 얼굴 인식 도어락 구조도: 카메라 영상을 등록 앱 enroll이 Haar Cascade로 얼굴을 검출해 128×128 이미지 15장을 MySQL face_images에 저장합니다. 인식 앱 recognize는 시작할 때 DB 이미지를 모두 불러와 LBPH 또는 최근접 이웃 모델을 학습하고, 연속 5프레임 인식에 성공하면 OPEN, 3초 동안 인식이 없으면 CLOSE를 Serial·Bluetooth로 Arduino 도어락에 보냅니다. 도어락은 모터를 열고 리드 스위치로 문 닫힘을 확인해 자동으로 잠급니다. 창문 Arduino는 Bluetooth 단말에서 따로 제어합니다.</title>
+                  <defs><marker id="dg-sh-arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path class="d-arrow-head" d="M0 0L10 5L0 10z"/></marker></defs>
+                  <rect class="d-box" x="12" y="118" width="104" height="70" rx="8"/>
+                  <text class="d-title" x="64" y="142">카메라</text>
+                  <text class="d-sub" x="64" y="166">로컬 · RTSP</text>
+
+                  <rect class="d-box" x="150" y="24" width="190" height="120" rx="8"/>
+                  <text class="d-title" x="245" y="44">enroll · 얼굴 등록</text>
+                  <rect class="d-chip" x="164" y="62" width="162" height="28" rx="4"/><text class="d-label" x="245" y="76">Haar Cascade 얼굴 검출</text>
+                  <rect class="d-chip" x="164" y="98" width="162" height="28" rx="4"/><text class="d-label" x="245" y="112">128×128 PNG 15장</text>
+
+                  <rect class="d-box d-box--accent" x="150" y="166" width="190" height="150" rx="8"/>
+                  <text class="d-title" x="245" y="186">recognize · 인식</text>
+                  <rect class="d-chip" x="164" y="204" width="162" height="28" rx="4"/><text class="d-label" x="245" y="218">LBPH · NN 학습 · 예측</text>
+                  <rect class="d-chip d-chip--strong" x="164" y="240" width="162" height="28" rx="4"/><text class="d-label" x="245" y="254">연속 5프레임 → OPEN</text>
+                  <rect class="d-chip" x="164" y="276" width="162" height="28" rx="4"/><text class="d-label" x="245" y="290">3초 미인식 → CLOSE</text>
+
+                  <rect class="d-box" x="392" y="24" width="148" height="120" rx="8"/>
+                  <text class="d-title" x="466" y="48">MySQL</text>
+                  <text class="d-code" x="466" y="84">face_images</text>
+                  <text class="d-sub" x="466" y="112">LONGBLOB 얼굴 이미지</text>
+
+                  <rect class="d-box" x="576" y="24" width="128" height="120" rx="8"/>
+                  <text class="d-title" x="640" y="48">Arduino 창문</text>
+                  <text class="d-code" x="640" y="84">OPEN · CLOSE</text>
+                  <text class="d-sub" x="640" y="112">BT 단말에서 직접 제어</text>
+
+                  <rect class="d-box d-box--accent" x="576" y="166" width="128" height="150" rx="8"/>
+                  <text class="d-title" x="640" y="186">Arduino 도어락</text>
+                  <rect class="d-chip" x="588" y="204" width="104" height="28" rx="4"/><text class="d-label" x="640" y="218">모터 열림</text>
+                  <rect class="d-chip" x="588" y="240" width="104" height="28" rx="4"/><text class="d-label" x="640" y="254">리드 스위치 확인</text>
+                  <rect class="d-chip d-chip--strong" x="588" y="276" width="104" height="28" rx="4"/><text class="d-label" x="640" y="290">자동 잠금</text>
+                  <path class="d-arrow" d="M640 232V238" marker-end="url(#dg-sh-arrow)"/>
+                  <path class="d-arrow" d="M640 268V274" marker-end="url(#dg-sh-arrow)"/>
+
+                  <path class="d-arrow" d="M116 140C132 140 132 84 148 84" marker-end="url(#dg-sh-arrow)"/>
+                  <path class="d-arrow" d="M116 166C132 166 132 241 148 241" marker-end="url(#dg-sh-arrow)"/>
+                  <path class="d-arrow" d="M340 84H390" marker-end="url(#dg-sh-arrow)"/>
+                  <text class="d-code" x="365" y="72">INSERT</text>
+                  <path class="d-arrow" d="M410 144V204H342" marker-end="url(#dg-sh-arrow)"/>
+                  <text class="d-edge" x="470" y="176">시작 시 전체 로드</text>
+                  <path class="d-arrow" d="M340 254H574" marker-end="url(#dg-sh-arrow)"/>
+                  <text class="d-edge d-edge--strong" x="457" y="240">Serial · Bluetooth</text>
+                  <text class="d-edge" x="457" y="268">OPEN / CLOSE · 9600bps</text>
+                  <text class="d-sub" x="457" y="300">rfcomm → ttyACM · ttyUSB 자동 탐색</text>
+                </svg>
+                <figcaption>시스템 구조도 — 카메라 → 얼굴 등록 · MySQL → 얼굴 인식 → Serial · Bluetooth → Arduino 도어락</figcaption>
+              </figure>
+            </div>
+            <div class="card-panel" role="tabpanel" id="panel-sh-ui" aria-labelledby="tab-sh-ui" hidden>
             <div class="project-gallery">
               <figure class="project-preview project-preview--smart-home">
                 <img src="assets/smart-home-showcase.png" alt="SmartHome 전시용 하드웨어 프로토타입">
@@ -1915,6 +2134,7 @@
                 <img src="assets/smart-home-dashboard.png" alt="SmartHome 통합 대시보드">
                 <figcaption>온도·습도·가스·반려동물 상태를 확인하는 통합 대시보드</figcaption>
               </figure>
+            </div>
             </div>
             <div class="tags"><span>C++</span><span>OpenCV</span><span>Arduino</span><span>Qt</span></div>
           </div>
@@ -1927,6 +2147,58 @@
             <p class="project-type">.NET · NETWORK GAME</p>
             <h3>MCO_Park</h3>
             <p>서버 권위형 물리 처리와 실시간 상태 동기화로 여러 사용자가 함께 진행하는 WinForms 협동 플랫폼 게임입니다.</p>
+            <div class="tab-list tab-list--sub" role="tablist" aria-label="MCO_Park 상세 보기">
+              <button class="tab is-active" type="button" role="tab" id="tab-mp-flow" aria-controls="panel-mp-flow" aria-selected="true">흐름도</button>
+              <button class="tab" type="button" role="tab" id="tab-mp-ui" aria-controls="panel-mp-ui" aria-selected="false" tabindex="-1">화면</button>
+            </div>
+            <div class="card-panel" role="tabpanel" id="panel-mp-flow" aria-labelledby="tab-mp-flow">
+              <figure class="project-preview project-diagram">
+                <svg viewBox="0 0 720 330" role="img" aria-labelledby="dg-mp-title">
+                  <title id="dg-mp-title">MCO_Park 구조도: 여러 WinForms 클라이언트가 TCP 5000 포트로 서버에 접속해 키 상태만 INPUT으로 보냅니다. 권위형 게임 서버는 30ms PhysicsLoop에서 입력, 중력, X·Y 충돌과 머리 밟기를 계산해 STATE_SHORT로 전파하고, 12초 동안 패킷이 없는 클라이언트는 TimeoutLoop에서 정리합니다. MapManager는 4개 맵의 별 획득, 문 개방, 전원 통과에 따른 다음 맵 전환을 관리하고 MAP_SNAPSHOT으로 전파합니다. 두 쪽은 12바이트 헤더와 JSON 바디를 쓰는 CommonProtocol을 공유합니다.</title>
+                  <defs><marker id="dg-mp-arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path class="d-arrow-head" d="M0 0L10 5L0 10z"/></marker></defs>
+                  <rect class="d-box" x="16" y="30" width="190" height="210" rx="8"/>
+                  <text class="d-title" x="111" y="52">WinForms Client ×N</text>
+                  <rect class="d-chip" x="30" y="70" width="162" height="28" rx="4"/><text class="d-label" x="111" y="84">LoginForm · 닉네임 입장</text>
+                  <rect class="d-chip" x="30" y="106" width="162" height="28" rx="4"/><text class="d-label" x="111" y="120">키 상태 30ms 전송</text>
+                  <rect class="d-chip" x="30" y="142" width="162" height="28" rx="4"/><text class="d-label" x="111" y="156">상태 수신 → 렌더링</text>
+                  <rect class="d-chip" x="30" y="178" width="162" height="28" rx="4"/><text class="d-label" x="111" y="192">EndForm · 재시작</text>
+
+                  <rect class="d-box d-box--accent" x="300" y="30" width="220" height="210" rx="8"/>
+                  <text class="d-title" x="410" y="52">Game Server (권위형)</text>
+                  <rect class="d-chip d-chip--strong" x="314" y="70" width="192" height="28" rx="4"/><text class="d-code" x="410" y="84">PhysicsLoop · 30ms</text>
+                  <rect class="d-chip" x="314" y="106" width="192" height="28" rx="4"/><text class="d-label" x="410" y="120">입력 → 중력 → X·Y 충돌</text>
+                  <rect class="d-chip" x="314" y="142" width="192" height="28" rx="4"/><text class="d-label" x="410" y="156">머리 밟기 · 착지 보정</text>
+                  <rect class="d-chip" x="314" y="178" width="192" height="28" rx="4"/><text class="d-label" x="410" y="192">TimeoutLoop · 12초 정리</text>
+
+                  <rect class="d-box" x="560" y="30" width="144" height="210" rx="8"/>
+                  <text class="d-title" x="632" y="52">MapManager</text>
+                  <rect class="d-chip" x="572" y="70" width="120" height="28" rx="4"/><text class="d-label" x="632" y="84">맵 4개</text>
+                  <rect class="d-chip" x="572" y="106" width="120" height="28" rx="4"/><text class="d-label" x="632" y="120">별 전부 획득</text>
+                  <rect class="d-chip" x="572" y="142" width="120" height="28" rx="4"/><text class="d-label" x="632" y="156">문 개방</text>
+                  <rect class="d-chip d-chip--strong" x="572" y="178" width="120" height="28" rx="4"/><text class="d-label" x="632" y="192">전원 통과 → 다음 맵</text>
+                  <path class="d-arrow" d="M632 98V104" marker-end="url(#dg-mp-arrow)"/>
+                  <path class="d-arrow" d="M632 134V140" marker-end="url(#dg-mp-arrow)"/>
+                  <path class="d-arrow" d="M632 170V176" marker-end="url(#dg-mp-arrow)"/>
+
+                  <text class="d-edge d-edge--strong" x="253" y="60">TCP :5000</text>
+                  <path class="d-arrow" d="M206 100H298" marker-end="url(#dg-mp-arrow)"/>
+                  <text class="d-code" x="253" y="88">INPUT</text>
+                  <path class="d-arrow" d="M298 150H208" marker-end="url(#dg-mp-arrow)"/>
+                  <text class="d-code" x="253" y="138">STATE_SHORT</text>
+                  <path class="d-arrow" d="M298 200H208" marker-end="url(#dg-mp-arrow)"/>
+                  <text class="d-code" x="253" y="188">MAP_SNAPSHOT</text>
+                  <path class="d-arrow" d="M520 135H558" marker-start="url(#dg-mp-arrow)" marker-end="url(#dg-mp-arrow)"/>
+
+                  <rect class="d-box" x="16" y="268" width="688" height="54" rx="8"/>
+                  <text class="d-title" x="360" y="286">CommonProtocol · 공유 라이브러리</text>
+                  <text class="d-code" x="360" y="308">[MsgId 4B][MsgType 4B][BodyLength 4B] + UTF-8 JSON</text>
+                  <path class="d-arrow" d="M111 240V266" marker-end="url(#dg-mp-arrow)"/>
+                  <path class="d-arrow" d="M410 240V266" marker-end="url(#dg-mp-arrow)"/>
+                </svg>
+                <figcaption>시스템 구조도 — 클라이언트는 키 입력만 보내고, 물리 · 충돌 · 맵 진행은 서버가 계산해 전파</figcaption>
+              </figure>
+            </div>
+            <div class="card-panel" role="tabpanel" id="panel-mp-ui" aria-labelledby="tab-mp-ui" hidden>
             <div class="project-gallery">
               <figure class="project-preview project-preview--mco-park">
                 <img src="assets/mco-park-login.png" alt="MCO_Park 닉네임 입력 및 로그인 화면">
@@ -1936,6 +2208,7 @@
                 <img src="assets/mco-park-end.png" alt="MCO_Park 게임 클리어 화면">
                 <figcaption>협동 플레이를 완료한 뒤 표시되는 게임 클리어 화면</figcaption>
               </figure>
+            </div>
             </div>
             <div class="tags"><span>C#</span><span>.NET 9</span><span>WinForms</span><span>TCP</span></div>
           </div>
@@ -1948,10 +2221,73 @@
             <p class="project-type">AI · INDUSTRIAL VISION</p>
             <h3>MFC_CanScan</h3>
             <p>Basler 카메라와 MFC 클라이언트, C# 중계 서버, Python YOLO 추론을 연결한 제품 품질 검사 시스템입니다.</p>
-            <figure class="project-preview project-preview--mfc-canscan">
-              <img src="assets/mfc-canscan-inspection.png" alt="MFC_CanScan 캔 불량 검사 화면">
-              <figcaption>카메라 영상과 판정 결과를 보여주는 MFC_CanScan 검사 화면</figcaption>
-            </figure>
+            <div class="tab-list tab-list--sub" role="tablist" aria-label="MFC_CanScan 상세 보기">
+              <button class="tab is-active" type="button" role="tab" id="tab-cs-flow" aria-controls="panel-cs-flow" aria-selected="true">흐름도</button>
+              <button class="tab" type="button" role="tab" id="tab-cs-ui" aria-controls="panel-cs-ui" aria-selected="false" tabindex="-1">화면</button>
+            </div>
+            <div class="card-panel" role="tabpanel" id="panel-cs-flow" aria-labelledby="tab-cs-flow">
+              <figure class="project-preview project-diagram">
+                <svg viewBox="0 0 720 340" role="img" aria-labelledby="dg-cs-title">
+                  <title id="dg-cs-title">MFC_CanScan 구조도: Basler 카메라 프레임을 MFC 클라이언트가 Pylon으로 받아 OpenCV로 미리 보고 JPEG로 인코딩해 TCP 7000 포트로 C# 중계 서버에 보냅니다. C# 서버는 클라이언트 세션마다 Python 서버 연결을 따로 열어 패킷을 양방향으로 중계하고, 원본 이미지를 저장하며 MySQL DETECT_RESULT에 기록합니다. Python 서버는 TCP 8888 포트로 이미지를 받아 YOLO last.pt 모델로 판정하고 결과를 돌려주며, MFC는 PASS·FAIL과 누적 개수를 표시합니다. 세 프로그램은 9바이트 헤더 패킷을 공통으로 씁니다.</title>
+                  <defs><marker id="dg-cs-arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path class="d-arrow-head" d="M0 0L10 5L0 10z"/></marker></defs>
+                  <rect class="d-box" x="12" y="100" width="92" height="70" rx="8"/>
+                  <text class="d-title" x="58" y="124">Basler</text>
+                  <text class="d-sub" x="58" y="148">Pylon SDK</text>
+
+                  <rect class="d-box d-box--accent" x="130" y="24" width="160" height="220" rx="8"/>
+                  <text class="d-title" x="210" y="44">MFC Client</text>
+                  <rect class="d-chip" x="142" y="62" width="136" height="28" rx="4"/><text class="d-label" x="210" y="76">최신 프레임 그랩</text>
+                  <rect class="d-chip" x="142" y="98" width="136" height="28" rx="4"/><text class="d-label" x="210" y="112">OpenCV 프리뷰 · FPS</text>
+                  <rect class="d-chip" x="142" y="134" width="136" height="28" rx="4"/><text class="d-label" x="210" y="148">JPEG 인코딩 · 전송</text>
+                  <rect class="d-chip d-chip--strong" x="142" y="170" width="136" height="28" rx="4"/><text class="d-label" x="210" y="184">PASS / FAIL 집계</text>
+                  <text class="d-sub" x="210" y="222">수신 스레드 → UI 갱신</text>
+
+                  <rect class="d-box" x="340" y="24" width="172" height="220" rx="8"/>
+                  <text class="d-title" x="426" y="44">C# Relay Server</text>
+                  <rect class="d-chip" x="352" y="62" width="148" height="28" rx="4"/><text class="d-label" x="426" y="76">세션별 Python 연결</text>
+                  <rect class="d-chip" x="352" y="98" width="148" height="28" rx="4"/><text class="d-label" x="426" y="112">양방향 Relay Loop</text>
+                  <rect class="d-chip" x="352" y="134" width="148" height="28" rx="4"/><text class="d-label" x="426" y="148">원본 이미지 저장</text>
+                  <rect class="d-chip" x="352" y="170" width="148" height="28" rx="4"/><text class="d-label" x="426" y="184">ACK · 판정 기록</text>
+                  <text class="d-sub" x="426" y="222">.NET 8 WinForms</text>
+
+                  <rect class="d-box d-box--accent" x="562" y="24" width="146" height="220" rx="8"/>
+                  <text class="d-title" x="635" y="44">Python AI</text>
+                  <rect class="d-chip" x="574" y="62" width="122" height="28" rx="4"/><text class="d-label" x="635" y="76">asyncio TCP</text>
+                  <rect class="d-chip d-chip--strong" x="574" y="98" width="122" height="28" rx="4"/><text class="d-code" x="635" y="112">YOLO last.pt</text>
+                  <rect class="d-chip" x="574" y="134" width="122" height="28" rx="4"/><text class="d-label" x="635" y="148">conf · IoU 0.7</text>
+                  <rect class="d-chip" x="574" y="170" width="122" height="28" rx="4"/><text class="d-label" x="635" y="184">판정 박스 저장</text>
+                  <text class="d-sub" x="635" y="222">클래스 1 PASS · 0 FAIL</text>
+
+                  <rect class="d-box" x="340" y="272" width="172" height="56" rx="8"/>
+                  <text class="d-title" x="426" y="290">MySQL</text>
+                  <text class="d-code" x="426" y="312">DETECT_RESULT</text>
+
+                  <path class="d-arrow" d="M104 135H128" marker-end="url(#dg-cs-arrow)"/>
+                  <path class="d-arrow" d="M290 100H338" marker-end="url(#dg-cs-arrow)"/>
+                  <text class="d-edge" x="315" y="88">이미지</text>
+                  <path class="d-arrow" d="M338 150H292" marker-end="url(#dg-cs-arrow)"/>
+                  <text class="d-edge" x="315" y="138">판정</text>
+                  <text class="d-edge d-edge--strong" x="315" y="200">:7000</text>
+                  <path class="d-arrow" d="M512 100H560" marker-end="url(#dg-cs-arrow)"/>
+                  <text class="d-edge" x="537" y="88">이미지</text>
+                  <path class="d-arrow" d="M560 150H514" marker-end="url(#dg-cs-arrow)"/>
+                  <text class="d-edge" x="537" y="138">결과</text>
+                  <text class="d-edge d-edge--strong" x="537" y="200">:8888</text>
+                  <path class="d-arrow" d="M426 244V270" marker-end="url(#dg-cs-arrow)"/>
+                  <text class="d-edge" x="482" y="257">INSERT · UPDATE</text>
+
+                  <text class="d-sub" x="210" y="284">공통 9바이트 헤더 · 리틀엔디안</text>
+                  <text class="d-code" x="210" y="306">[TYPE 1B][LEN 4B][IMGID 4B] + BODY</text>
+                </svg>
+                <figcaption>시스템 구조도 — Basler 카메라 → MFC 클라이언트 ↔ C# 중계 서버 ↔ Python YOLO 서버, 판정 이력은 MySQL에 기록</figcaption>
+              </figure>
+            </div>
+            <div class="card-panel" role="tabpanel" id="panel-cs-ui" aria-labelledby="tab-cs-ui" hidden>
+              <figure class="project-preview project-preview--mfc-canscan">
+                <img src="assets/mfc-canscan-inspection.png" alt="MFC_CanScan 캔 불량 검사 화면">
+                <figcaption>카메라 영상과 판정 결과를 보여주는 MFC_CanScan 검사 화면</figcaption>
+              </figure>
+            </div>
             <div class="tags"><span>MFC</span><span>C#</span><span>YOLO</span><span>OpenCV</span></div>
           </div>
           <a class="project-link" href="https://github.com/mmmmz986/MFC_Project" target="_blank" rel="noopener noreferrer" aria-label="MFC CanScan GitHub 저장소 열기">GitHub <span aria-hidden="true">↗</span></a>
@@ -1963,6 +2299,65 @@
             <p class="project-type">WPF · ROBOT CONTROL</p>
             <h3>WPF_RCS</h3>
             <p>WPF 원격 제어 UI와 C# 라우팅 서버, Python DOBOT 제어를 통합한 차량 원격 제어 시스템입니다.</p>
+            <div class="tab-list tab-list--sub" role="tablist" aria-label="WPF_RCS 상세 보기">
+              <button class="tab is-active" type="button" role="tab" id="tab-rc-flow" aria-controls="panel-rc-flow" aria-selected="true">흐름도</button>
+              <button class="tab" type="button" role="tab" id="tab-rc-ui" aria-controls="panel-rc-ui" aria-selected="false" tabindex="-1">화면</button>
+            </div>
+            <div class="card-panel" role="tabpanel" id="panel-rc-flow" aria-labelledby="tab-rc-flow">
+              <figure class="project-preview project-diagram">
+                <svg viewBox="0 0 720 340" role="img" aria-labelledby="dg-rc-title">
+                  <title id="dg-rc-title">WPF_RCS 구조도: RCS WPF 클라이언트의 로그인·가입, 상태, 제어, 충전 화면이 TCP 7000 포트로 WPF 서버에 요청을 보냅니다. 서버는 접속 직후 CLIENT_IDENTIFY로 RCS와 DOBOT을 구분하고 RouteMessage에서 메시지를 라우팅합니다. 시동·주차·출차·배터리 요청은 DOBOT Python 클라이언트로 전달되어 명령 큐에서 순서대로 로봇 주행으로 실행되고, 도어·공조 요청은 서버가 상태를 모의해 응답합니다. 회원 정보와 차량 상태는 MySQL users, car_status 테이블에 저장합니다.</title>
+                  <defs><marker id="dg-rc-arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path class="d-arrow-head" d="M0 0L10 5L0 10z"/></marker></defs>
+                  <rect class="d-box" x="16" y="24" width="176" height="220" rx="8"/>
+                  <text class="d-title" x="104" y="44">RCS Client (WPF)</text>
+                  <rect class="d-chip" x="30" y="62" width="148" height="28" rx="4"/><text class="d-label" x="104" y="76">Login · Enroll</text>
+                  <rect class="d-chip" x="30" y="98" width="148" height="28" rx="4"/><text class="d-label" x="104" y="112">Status · 시동 · 도어</text>
+                  <rect class="d-chip" x="30" y="134" width="148" height="28" rx="4"/><text class="d-label" x="104" y="148">Controls · 공조 · 주차</text>
+                  <rect class="d-chip" x="30" y="170" width="148" height="28" rx="4"/><text class="d-label" x="104" y="184">Charging · 배터리</text>
+                  <text class="d-sub" x="104" y="222">비밀번호 SHA-256 전송</text>
+
+                  <rect class="d-box d-box--accent" x="262" y="24" width="196" height="220" rx="8"/>
+                  <text class="d-title" x="360" y="44">WPF Server</text>
+                  <rect class="d-chip d-chip--strong" x="276" y="62" width="168" height="28" rx="4"/><text class="d-code" x="360" y="76">CLIENT_IDENTIFY</text>
+                  <rect class="d-chip" x="276" y="98" width="168" height="28" rx="4"/><text class="d-label" x="360" y="112">RouteMessage 라우팅</text>
+                  <rect class="d-chip" x="276" y="134" width="168" height="28" rx="4"/><text class="d-label" x="360" y="148">도어 · 공조 상태 모의</text>
+                  <rect class="d-chip" x="276" y="170" width="168" height="28" rx="4"/><text class="d-code" x="360" y="184">DatabaseManager</text>
+                  <text class="d-sub" x="360" y="222">접속 · 송수신 로그 화면</text>
+
+                  <rect class="d-box d-box--accent" x="528" y="24" width="180" height="160" rx="8"/>
+                  <text class="d-title" x="618" y="44">DOBOT Client (Python)</text>
+                  <rect class="d-chip" x="542" y="62" width="152" height="28" rx="4"/><text class="d-label" x="618" y="76">명령 큐 순차 실행</text>
+                  <rect class="d-chip" x="542" y="98" width="152" height="28" rx="4"/><text class="d-label" x="618" y="112">주행 · 주차 · 출차</text>
+                  <rect class="d-chip" x="542" y="134" width="152" height="28" rx="4"/><text class="d-label" x="618" y="148">전압 → 배터리 %</text>
+
+                  <rect class="d-box" x="528" y="210" width="180" height="56" rx="8"/>
+                  <text class="d-title" x="618" y="228">DobotEDU 로봇</text>
+                  <text class="d-sub" x="618" y="250">회전 · 라인 추적 주행</text>
+
+                  <rect class="d-box" x="262" y="272" width="196" height="56" rx="8"/>
+                  <text class="d-title" x="360" y="290">MySQL</text>
+                  <text class="d-code" x="360" y="312">users · car_status</text>
+
+                  <path class="d-arrow" d="M192 100H260" marker-end="url(#dg-rc-arrow)"/>
+                  <text class="d-edge" x="227" y="88">요청</text>
+                  <path class="d-arrow" d="M260 150H194" marker-end="url(#dg-rc-arrow)"/>
+                  <text class="d-edge" x="227" y="138">응답 · 상태</text>
+                  <text class="d-edge d-edge--strong" x="227" y="200">TCP :7000</text>
+                  <path class="d-arrow" d="M458 100H526" marker-end="url(#dg-rc-arrow)"/>
+                  <text class="d-edge" x="492" y="88">주행 명령</text>
+                  <path class="d-arrow" d="M526 150H460" marker-end="url(#dg-rc-arrow)"/>
+                  <text class="d-code" x="492" y="138">*_RES</text>
+                  <path class="d-arrow" d="M618 184V208" marker-end="url(#dg-rc-arrow)"/>
+                  <path class="d-arrow" d="M360 244V270" marker-end="url(#dg-rc-arrow)"/>
+                  <text class="d-edge" x="410" y="257">가입 · 로그인</text>
+
+                  <text class="d-sub" x="104" y="284">길이 4B + UTF-8 JSON</text>
+                  <text class="d-code" x="104" y="306">*_REQ ↔ *_RES</text>
+                </svg>
+                <figcaption>시스템 구조도 — RCS 클라이언트 ↔ TCP :7000 ↔ WPF 서버 ↔ DOBOT 클라이언트 → 로봇 주행, 계정 · 차량 상태는 MySQL</figcaption>
+              </figure>
+            </div>
+            <div class="card-panel" role="tabpanel" id="panel-rc-ui" aria-labelledby="tab-rc-ui" hidden>
             <div class="project-gallery project-gallery--three">
               <figure class="project-preview project-preview--wpf-rcs">
                 <img src="assets/wpf-rcs-dashboard.png" alt="WPF_RCS 차량 원격 제어 대시보드">
@@ -1976,6 +2371,7 @@
                 <img src="assets/wpf-rcs-map.png" alt="WPF_RCS 로봇 주행 맵">
                 <figcaption>다중 로봇 주행과 경로 제어를 검증한 테스트 맵</figcaption>
               </figure>
+            </div>
             </div>
             <div class="tags"><span>WPF</span><span>.NET 8</span><span>Python</span><span>MySQL</span></div>
           </div>

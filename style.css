@@ -929,6 +929,10 @@ a {
   margin-top: 0;
 }
 
+.card-panel > .project-gallery {
+  margin-top: 0;
+}
+
 .card-panel > .project-points {
   margin-top: 0.6rem;
 }
