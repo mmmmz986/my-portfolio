@@ -1517,9 +1517,12 @@ a {
 }
 
 .footer-links a {
+  display: inline-flex;
+  gap: 0.6rem;
+  align-items: center;
   color: var(--muted);
   font-family: var(--mono);
-  font-size: 0.92rem;
+  font-size: 1.2rem;
   text-decoration: none;
   transition: color 180ms ease;
 }
@@ -1527,6 +1530,12 @@ a {
 .footer-links a:hover,
 .footer-links a:focus-visible {
   color: var(--text);
+}
+
+.footer-icon {
+  flex: none;
+  width: 1.6em;
+  height: 1.6em;
 }
 
 .footer-bottom {
