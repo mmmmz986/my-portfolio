@@ -67,8 +67,8 @@
           <span class="panel-index">2026</span>
         </div>
         <dl class="panel-stats">
-          <div><dt>Projects</dt><dd>10</dd></div>
-          <div><dt>Work</dt><dd>03</dd></div>
+          <div><dt>Projects</dt><dd>11</dd></div>
+          <div><dt>Work</dt><dd>04</dd></div>
           <div><dt>Languages</dt><dd>05</dd></div>
         </dl>
         <ul class="panel-focus" aria-label="기술 프로필">
@@ -86,7 +86,7 @@
         <div>
           <h2 class="section-title"><span class="section-index">01 /</span> PROJECTS</h2>
         </div>
-        <p class="project-count"><strong>03</strong> Projects</p>
+        <p class="project-count"><strong>04</strong> Projects</p>
       </div>
 
       <div class="tab-list" role="tablist" aria-label="프로젝트 분류" data-count-target=".project-count strong">
@@ -94,7 +94,7 @@
         <button class="tab" type="button" role="tab" id="tab-lms" aria-controls="panel-lms" aria-selected="false" tabindex="-1">LMS 과정</button>
       </div>
 
-      <div class="project-list project-panel" role="tabpanel" id="panel-work" aria-labelledby="tab-work" data-count="03">
+      <div class="project-list project-panel" role="tabpanel" id="panel-work" aria-labelledby="tab-work" data-count="04">
         <p class="work-notice">
           <span class="work-notice-label">NOTICE</span>
           회사에서 진행한 사내 프로젝트입니다. 실제 화면과 소스 코드는 회사 자산이라 공개할 수 없어,
@@ -1468,6 +1468,376 @@
           </div>
           <span class="project-link project-link--private">사내 프로젝트</span>
         </article>
+
+        <article class="project-card">
+          <div class="project-number">04</div>
+          <div class="project-main">
+            <p class="project-type">GLIM · MFC · SIDE VISION</p>
+            <h3>LVISION</h3>
+            <p>스위치 릴의 측면을 검사하는 MFC 비전 프로그램입니다. 프레임·프리 실링·포스트 실링 화면별로 패턴·밝기·치수를 검사하고, 고객사 요청에 맞춰 요약표·파라미터·불량 집계 창을 새로 설계했습니다.</p>
+            <div class="tab-list tab-list--sub" role="tablist" aria-label="LVISION 상세 보기">
+              <button class="tab is-active" type="button" role="tab" id="tab-lv-flow" aria-controls="panel-lv-flow" aria-selected="true">흐름도</button>
+              <button class="tab" type="button" role="tab" id="tab-lv-ui" aria-controls="panel-lv-ui" aria-selected="false" tabindex="-1">화면</button>
+            </div>
+            <div class="card-panel" role="tabpanel" id="panel-lv-flow" aria-labelledby="tab-lv-flow">
+              <figure class="project-preview project-diagram">
+                <svg viewBox="0 0 720 290" role="img" aria-labelledby="dg-lv-title">
+                  <title id="dg-lv-title">LVISION 구조도: 프레임, 프리 실링, 포스트 실링, 프레임2 네 개의 스크린이 PKG 단위로 패턴, 밝기, 치수 검사를 수행합니다. 검사 결과는 누적형 요약표 Summary 1과 실시간 요약표 Summary 2, 불량 종류와 영역 인덱스를 집계하는 Result 창으로 전달되고, All Info 파라미터 창이 스크린별 검사 파라미터를 개별 또는 일괄로 설정합니다.</title>
+                  <defs><marker id="dg-lv-arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path class="d-arrow-head" d="M0 0L10 5L0 10z"/></marker></defs>
+                  <rect class="d-box" x="16" y="30" width="180" height="230" rx="8"/>
+                  <text class="d-title" x="106" y="54">Screen</text>
+                  <rect class="d-chip" x="30" y="74" width="152" height="30" rx="4"/><text class="d-label" x="106" y="89">1 · FRAME</text>
+                  <rect class="d-chip" x="30" y="114" width="152" height="30" rx="4"/><text class="d-label" x="106" y="129">2 · PRE SEALING</text>
+                  <rect class="d-chip" x="30" y="154" width="152" height="30" rx="4"/><text class="d-label" x="106" y="169">3 · POST SEALING</text>
+                  <rect class="d-chip" x="30" y="194" width="152" height="30" rx="4"/><text class="d-label" x="106" y="209">4 · FRAME2</text>
+                  <text class="d-sub" x="106" y="244">v4.69에서 4번 추가</text>
+
+                  <rect class="d-box d-box--accent" x="252" y="30" width="190" height="230" rx="8"/>
+                  <text class="d-title" x="347" y="54">PKG 단위 검사</text>
+                  <rect class="d-chip" x="268" y="74" width="158" height="30" rx="4"/><text class="d-label" x="347" y="89">Pattern</text>
+                  <rect class="d-chip" x="268" y="124" width="158" height="30" rx="4"/><text class="d-label" x="347" y="139">Brightness</text>
+                  <rect class="d-chip d-chip--strong" x="268" y="174" width="158" height="30" rx="4"/><text class="d-label" x="347" y="189">Measure · 엣지 확정</text>
+                  <text class="d-sub" x="347" y="236">스크린마다 검사 조합이 다름</text>
+
+                  <rect class="d-box" x="498" y="30" width="206" height="62" rx="8"/>
+                  <text class="d-title" x="601" y="54">Summary 1 · 2</text>
+                  <text class="d-sub" x="601" y="75">누적 100행 · 실시간 고정표</text>
+                  <rect class="d-box" x="498" y="114" width="206" height="62" rx="8"/>
+                  <text class="d-title" x="601" y="138">Result</text>
+                  <text class="d-sub" x="601" y="159">불량 종류 + 영역(인덱스) 집계</text>
+                  <rect class="d-box" x="498" y="198" width="206" height="62" rx="8"/>
+                  <text class="d-title" x="601" y="222">All Info 파라미터</text>
+                  <text class="d-sub" x="601" y="243">스크린별 ListCtrl 동적 생성</text>
+
+                  <path class="d-arrow" d="M196 145H250" marker-end="url(#dg-lv-arrow)"/>
+                  <text class="d-edge" x="223" y="134">이미지</text>
+                  <path class="d-arrow" d="M442 120C470 120 468 61 496 61" marker-end="url(#dg-lv-arrow)"/>
+                  <path class="d-arrow" d="M442 145H496" marker-end="url(#dg-lv-arrow)"/>
+                  <path class="d-arrow" d="M496 229C468 229 470 170 444 170" marker-end="url(#dg-lv-arrow)"/>
+                  <text class="d-edge" x="470" y="214">SET</text>
+                  <text class="d-edge" x="601" y="280">Summary 버튼으로 기존 결과를 보며 파라미터 조정</text>
+                </svg>
+                <figcaption>시스템 구조도 — 스크린별 이미지 → PKG 단위 검사 → 요약표 · 불량 집계 / 파라미터 창이 검사 설정</figcaption>
+              </figure>
+            </div>
+            <div class="card-panel" role="tabpanel" id="panel-lv-ui" aria-labelledby="tab-lv-ui" hidden>
+              <figure class="project-preview project-diagram project-mock">
+                <svg viewBox="0 0 720 600" role="img" aria-labelledby="mk-lv-title">
+                  <title id="mk-lv-title">LVISION 자동 검사 화면 목업: 상단 모델 정보 줄에 AUTO RUN 상태가 표시되고, 왼쪽에 FRAME, PRE SEALING, POST SEALING 세 개의 카메라 이미지와 각 이미지 아래 6개 PKG의 판정 막대가 있습니다. 오른쪽 위에는 PASS와 MEASURE 불량 비율을 보여주는 도넛 차트, 가운데에는 3D 뷰와 보기 버튼, 아래에는 PKG 1~6의 측정값 표가 있으며, 맨 아래에 검사·화면·장치·카메라·모드 버튼 그룹이 있습니다.</title>
+                  <rect class="m-frame" x="6" y="6" width="708" height="588" rx="8"/>
+                  <path class="m-titlebar" d="M6 14a8 8 0 0 1 8-8h692a8 8 0 0 1 8 8v18H6z"/>
+                  <circle class="m-dot" cx="20" cy="19" r="3.5"/>
+                  <circle class="m-dot" cx="32" cy="19" r="3.5"/>
+                  <circle class="m-dot" cx="44" cy="19" r="3.5"/>
+                  <text class="m-mono" x="58" y="19">LVISION · Switch Reel Side Vision</text>
+                  <text class="m-tiny m-tiny--bold m-tiny--ink" x="19.4" y="41.4">INFORMATION</text>
+                  <rect class="m-ok" x="20.5" y="55.4" width="70.2" height="27.0" rx="3"/>
+                  <text class="m-pill m-c" x="55.6" y="68.9">MODEL</text>
+                  <rect class="m-ok-soft" x="92.8" y="55.4" width="567.0" height="27.0" rx="2"/>
+                  <text class="m-judge m-lv-run m-c" x="376.3" y="68.9">AUTO RUN</text>
+                  <text class="m-tiny m-c" x="586.4" y="68.9">MODEL-01</text>
+                  <rect class="m-btn-bg" x="662.0" y="55.4" width="35.6" height="27.0" rx="2"/>
+                  <text class="m-btn m-c" x="679.8" y="68.9">····</text>
+                  <rect class="m-panel" x="15.1" y="93.2" width="344.5" height="126.4" rx="2"/>
+                  <text class="m-tiny m-tiny--ink" x="18.3" y="101.3">FRAME</text>
+                  <rect class="m-lv-light" x="19.4" y="108.9" width="290.5" height="96.1" rx="1"/>
+                  <rect class="m-cell" x="311.0" y="108.9" width="44.3" height="96.1" rx="1"/>
+                  <path class="m-lv-cross" d="M164.7 108.9V205.0"/>
+                  <rect class="m-lv-sample" x="25.3" y="132.1" width="28.1" height="32.4" rx="2"/>
+                  <path class="m-lv-sample" d="M25.3 132.1L53.4 164.5M53.4 132.1L25.3 164.5"/>
+                  <text class="m-tiny m-c" x="39.4" y="172.1">SAMPLE 1</text>
+                  <rect class="m-lv-roi" x="21.0" y="127.8" width="36.7" height="41.0" rx="0"/>
+                  <rect class="m-lv-sample" x="73.9" y="132.1" width="28.1" height="32.4" rx="2"/>
+                  <path class="m-lv-sample" d="M73.9 132.1L102.0 164.5M102.0 132.1L73.9 164.5"/>
+                  <text class="m-tiny m-c" x="88.0" y="172.1">SAMPLE 2</text>
+                  <rect class="m-lv-roi" x="69.6" y="127.8" width="36.7" height="41.0" rx="0"/>
+                  <rect class="m-lv-sample" x="122.0" y="132.1" width="28.1" height="32.4" rx="2"/>
+                  <path class="m-lv-sample" d="M122.0 132.1L150.1 164.5M150.1 132.1L122.0 164.5"/>
+                  <text class="m-tiny m-c" x="136.0" y="172.1">SAMPLE 3</text>
+                  <rect class="m-lv-roi" x="117.7" y="127.8" width="36.7" height="41.0" rx="0"/>
+                  <rect class="m-lv-sample" x="170.1" y="132.1" width="28.1" height="32.4" rx="2"/>
+                  <path class="m-lv-sample" d="M170.1 132.1L198.1 164.5M198.1 132.1L170.1 164.5"/>
+                  <text class="m-tiny m-c" x="184.1" y="172.1">SAMPLE 4</text>
+                  <rect class="m-lv-roi" x="165.7" y="127.8" width="36.7" height="41.0" rx="0"/>
+                  <rect class="m-lv-sample" x="218.1" y="132.1" width="28.1" height="32.4" rx="2"/>
+                  <path class="m-lv-sample" d="M218.1 132.1L246.2 164.5M246.2 132.1L218.1 164.5"/>
+                  <text class="m-tiny m-c" x="232.2" y="172.1">SAMPLE 5</text>
+                  <rect class="m-lv-roi" x="213.8" y="127.8" width="36.7" height="41.0" rx="0"/>
+                  <rect class="m-lv-sample" x="266.2" y="132.1" width="28.1" height="32.4" rx="2"/>
+                  <path class="m-lv-sample" d="M266.2 132.1L294.3 164.5M294.3 132.1L266.2 164.5"/>
+                  <text class="m-tiny m-c" x="280.2" y="172.1">SAMPLE 6</text>
+                  <rect class="m-lv-roi" x="261.9" y="127.8" width="36.7" height="41.0" rx="0"/>
+                  <text class="m-lv-pos m-c" x="170.6" y="116.5">FRAME 위치 = 0.00mm</text>
+                  <rect class="m-btn-bg" x="19.4" y="184.0" width="216.0" height="17.3" rx="2"/>
+                  <text class="m-tiny m-c" x="32.4" y="199.1">1 : 0.22</text>
+                  <circle class="m-lv-tool" cx="53.4" cy="194.8" r="5.9"/>
+                  <circle class="m-lv-tool" cx="96.6" cy="194.8" r="5.9"/>
+                  <circle class="m-lv-tool" cx="114.4" cy="194.8" r="5.9"/>
+                  <circle class="m-lv-tool" cx="133.9" cy="194.8" r="5.9"/>
+                  <circle class="m-lv-tool" cx="151.7" cy="194.8" r="5.9"/>
+                  <circle class="m-lv-tool" cx="167.9" cy="194.8" r="5.9"/>
+                  <circle class="m-lv-tool" cx="185.7" cy="194.8" r="5.9"/>
+                  <circle class="m-lv-tool" cx="203.5" cy="194.8" r="5.9"/>
+                  <rect class="m-cell" x="15.1" y="220.7" width="344.5" height="9.7" rx="0"/>
+                  <text class="m-tiny m-tiny--bold m-tiny--ink" x="18.9" y="225.5">RESULT OF FRAME</text>
+                  <rect class="m-ng" x="17.2" y="232.6" width="55.6" height="9.7" rx="1"/>
+                  <text class="m-pill m-pill--xs m-c" x="45.3" y="237.4">1</text>
+                  <rect class="m-ok" x="73.9" y="232.6" width="55.6" height="9.7" rx="1"/>
+                  <text class="m-pill m-pill--xs m-c" x="102.0" y="237.4">2</text>
+                  <rect class="m-ok" x="130.6" y="232.6" width="55.6" height="9.7" rx="1"/>
+                  <text class="m-pill m-pill--xs m-c" x="158.7" y="237.4">3</text>
+                  <rect class="m-ok" x="187.3" y="232.6" width="55.6" height="9.7" rx="1"/>
+                  <text class="m-pill m-pill--xs m-c" x="215.4" y="237.4">4</text>
+                  <rect class="m-ok" x="244.0" y="232.6" width="55.6" height="9.7" rx="1"/>
+                  <text class="m-pill m-pill--xs m-c" x="272.1" y="237.4">5</text>
+                  <rect class="m-ok" x="300.7" y="232.6" width="55.6" height="9.7" rx="1"/>
+                  <text class="m-pill m-pill--xs m-c" x="328.8" y="237.4">6</text>
+                  <rect class="m-panel" x="15.1" y="244.4" width="344.5" height="126.4" rx="2"/>
+                  <text class="m-tiny m-tiny--ink" x="18.3" y="252.5">PRE SEALING</text>
+                  <rect class="m-thumb" x="19.4" y="260.1" width="290.5" height="96.1" rx="1"/>
+                  <rect class="m-cell" x="311.0" y="260.1" width="44.3" height="96.1" rx="1"/>
+                  <path class="m-lv-cross" d="M164.7 260.1V356.2"/>
+                  <rect class="m-lv-sample m-lv-sample--dark" x="25.3" y="283.3" width="28.1" height="32.4" rx="2"/>
+                  <path class="m-lv-sample m-lv-sample--dark" d="M25.3 283.3L53.4 315.7M53.4 283.3L25.3 315.7"/>
+                  <text class="m-tiny m-lv-sample-text--dark m-c" x="39.4" y="323.3">SAMPLE 1</text>
+                  <rect class="m-lv-sample m-lv-sample--dark" x="73.9" y="283.3" width="28.1" height="32.4" rx="2"/>
+                  <path class="m-lv-sample m-lv-sample--dark" d="M73.9 283.3L102.0 315.7M102.0 283.3L73.9 315.7"/>
+                  <text class="m-tiny m-lv-sample-text--dark m-c" x="88.0" y="323.3">SAMPLE 2</text>
+                  <rect class="m-lv-sample m-lv-sample--dark" x="122.0" y="283.3" width="28.1" height="32.4" rx="2"/>
+                  <path class="m-lv-sample m-lv-sample--dark" d="M122.0 283.3L150.1 315.7M150.1 283.3L122.0 315.7"/>
+                  <text class="m-tiny m-lv-sample-text--dark m-c" x="136.0" y="323.3">SAMPLE 3</text>
+                  <rect class="m-lv-sample m-lv-sample--dark" x="170.1" y="283.3" width="28.1" height="32.4" rx="2"/>
+                  <path class="m-lv-sample m-lv-sample--dark" d="M170.1 283.3L198.1 315.7M198.1 283.3L170.1 315.7"/>
+                  <text class="m-tiny m-lv-sample-text--dark m-c" x="184.1" y="323.3">SAMPLE 4</text>
+                  <rect class="m-lv-sample m-lv-sample--dark" x="218.1" y="283.3" width="28.1" height="32.4" rx="2"/>
+                  <path class="m-lv-sample m-lv-sample--dark" d="M218.1 283.3L246.2 315.7M246.2 283.3L218.1 315.7"/>
+                  <text class="m-tiny m-lv-sample-text--dark m-c" x="232.2" y="323.3">SAMPLE 5</text>
+                  <rect class="m-lv-sample m-lv-sample--dark" x="266.2" y="283.3" width="28.1" height="32.4" rx="2"/>
+                  <path class="m-lv-sample m-lv-sample--dark" d="M266.2 283.3L294.3 315.7M294.3 283.3L266.2 315.7"/>
+                  <text class="m-tiny m-lv-sample-text--dark m-c" x="280.2" y="323.3">SAMPLE 6</text>
+                  <path class="m-lv-cross m-lv-cross--dash" d="M60.4 299.5H267.8"/>
+                  <rect class="m-cell" x="15.1" y="371.9" width="344.5" height="9.7" rx="0"/>
+                  <text class="m-tiny m-tiny--bold m-tiny--ink" x="18.9" y="376.7">RESULT OF PRE SEALING</text>
+                  <rect class="m-lv-idle" x="17.2" y="383.8" width="55.6" height="9.7" rx="1"/>
+                  <text class="m-tiny m-c" x="45.3" y="388.6">1</text>
+                  <rect class="m-lv-idle" x="73.9" y="383.8" width="55.6" height="9.7" rx="1"/>
+                  <text class="m-tiny m-c" x="102.0" y="388.6">2</text>
+                  <rect class="m-lv-idle" x="130.6" y="383.8" width="55.6" height="9.7" rx="1"/>
+                  <text class="m-tiny m-c" x="158.7" y="388.6">3</text>
+                  <rect class="m-lv-idle" x="187.3" y="383.8" width="55.6" height="9.7" rx="1"/>
+                  <text class="m-tiny m-c" x="215.4" y="388.6">4</text>
+                  <rect class="m-lv-idle" x="244.0" y="383.8" width="55.6" height="9.7" rx="1"/>
+                  <text class="m-tiny m-c" x="272.1" y="388.6">5</text>
+                  <rect class="m-lv-idle" x="300.7" y="383.8" width="55.6" height="9.7" rx="1"/>
+                  <text class="m-tiny m-c" x="328.8" y="388.6">6</text>
+                  <rect class="m-panel" x="15.1" y="395.6" width="344.5" height="126.4" rx="2"/>
+                  <text class="m-tiny m-tiny--ink" x="18.3" y="403.7">POST SEALING</text>
+                  <rect class="m-thumb" x="19.4" y="411.3" width="290.5" height="96.1" rx="1"/>
+                  <rect class="m-cell" x="311.0" y="411.3" width="44.3" height="96.1" rx="1"/>
+                  <path class="m-lv-cross" d="M164.7 411.3V507.4"/>
+                  <rect class="m-lv-sample m-lv-sample--dark" x="25.3" y="434.5" width="28.1" height="32.4" rx="2"/>
+                  <path class="m-lv-sample m-lv-sample--dark" d="M25.3 434.5L53.4 466.9M53.4 434.5L25.3 466.9"/>
+                  <text class="m-tiny m-lv-sample-text--dark m-c" x="39.4" y="474.5">SAMPLE 1</text>
+                  <rect class="m-lv-sample m-lv-sample--dark" x="73.9" y="434.5" width="28.1" height="32.4" rx="2"/>
+                  <path class="m-lv-sample m-lv-sample--dark" d="M73.9 434.5L102.0 466.9M102.0 434.5L73.9 466.9"/>
+                  <text class="m-tiny m-lv-sample-text--dark m-c" x="88.0" y="474.5">SAMPLE 2</text>
+                  <rect class="m-lv-sample m-lv-sample--dark" x="122.0" y="434.5" width="28.1" height="32.4" rx="2"/>
+                  <path class="m-lv-sample m-lv-sample--dark" d="M122.0 434.5L150.1 466.9M150.1 434.5L122.0 466.9"/>
+                  <text class="m-tiny m-lv-sample-text--dark m-c" x="136.0" y="474.5">SAMPLE 3</text>
+                  <rect class="m-lv-sample m-lv-sample--dark" x="170.1" y="434.5" width="28.1" height="32.4" rx="2"/>
+                  <path class="m-lv-sample m-lv-sample--dark" d="M170.1 434.5L198.1 466.9M198.1 434.5L170.1 466.9"/>
+                  <text class="m-tiny m-lv-sample-text--dark m-c" x="184.1" y="474.5">SAMPLE 4</text>
+                  <rect class="m-lv-sample m-lv-sample--dark" x="218.1" y="434.5" width="28.1" height="32.4" rx="2"/>
+                  <path class="m-lv-sample m-lv-sample--dark" d="M218.1 434.5L246.2 466.9M246.2 434.5L218.1 466.9"/>
+                  <text class="m-tiny m-lv-sample-text--dark m-c" x="232.2" y="474.5">SAMPLE 5</text>
+                  <rect class="m-lv-sample m-lv-sample--dark" x="266.2" y="434.5" width="28.1" height="32.4" rx="2"/>
+                  <path class="m-lv-sample m-lv-sample--dark" d="M266.2 434.5L294.3 466.9M294.3 434.5L266.2 466.9"/>
+                  <text class="m-tiny m-lv-sample-text--dark m-c" x="280.2" y="474.5">SAMPLE 6</text>
+                  <path class="m-lv-cross m-lv-cross--dash" d="M60.4 450.7H267.8"/>
+                  <rect class="m-cell" x="15.1" y="523.1" width="344.5" height="9.7" rx="0"/>
+                  <text class="m-tiny m-tiny--bold m-tiny--ink" x="18.9" y="527.9">RESULT OF POST SEALING</text>
+                  <rect class="m-lv-idle" x="17.2" y="535.0" width="55.6" height="9.7" rx="1"/>
+                  <text class="m-tiny m-c" x="45.3" y="539.8">1</text>
+                  <rect class="m-lv-idle" x="73.9" y="535.0" width="55.6" height="9.7" rx="1"/>
+                  <text class="m-tiny m-c" x="102.0" y="539.8">2</text>
+                  <rect class="m-lv-idle" x="130.6" y="535.0" width="55.6" height="9.7" rx="1"/>
+                  <text class="m-tiny m-c" x="158.7" y="539.8">3</text>
+                  <rect class="m-lv-idle" x="187.3" y="535.0" width="55.6" height="9.7" rx="1"/>
+                  <text class="m-tiny m-c" x="215.4" y="539.8">4</text>
+                  <rect class="m-lv-idle" x="244.0" y="535.0" width="55.6" height="9.7" rx="1"/>
+                  <text class="m-tiny m-c" x="272.1" y="539.8">5</text>
+                  <rect class="m-lv-idle" x="300.7" y="535.0" width="55.6" height="9.7" rx="1"/>
+                  <text class="m-tiny m-c" x="328.8" y="539.8">6</text>
+                  <rect class="m-panel" x="361.8" y="93.2" width="341.3" height="149.0" rx="2"/>
+                  <text class="m-head m-c" x="532.4" y="106.7">FRAME / TOTAL=12</text>
+                  <path class="m-grid" d="M367.2 122.4H697.6"/>
+                  <circle class="m-lv-ring m-lv-ring--ok" cx="532.4" cy="178.6" r="37.8" stroke-width="24.8"/>
+                  <circle class="m-lv-ring m-lv-ring--ng" cx="532.4" cy="178.6" r="37.8" stroke-width="24.8" stroke-dasharray="19.8 237.5" transform="rotate(-120 532.4 178.6)"/>
+                  <rect class="m-ok" x="636.1" y="165.1" width="5.4" height="5.4" rx="0"/>
+                  <text class="m-tiny m-tiny--bold m-tiny--ink" x="643.6" y="167.8">PASS</text>
+                  <text class="m-tiny m-tiny--ink" x="643.6" y="175.3">11 (91.67%)</text>
+                  <rect class="m-ng" x="636.1" y="181.3" width="5.4" height="5.4" rx="0"/>
+                  <text class="m-tiny m-tiny--bold m-tiny--ink" x="643.6" y="184.0">MEASURE</text>
+                  <text class="m-tiny m-tiny--ink" x="643.6" y="191.5">1 (8.33%)</text>
+                  <rect class="m-panel" x="361.8" y="244.4" width="341.3" height="195.5" rx="2"/>
+                  <rect class="m-chart-head" x="362.8" y="246.6" width="31.3" height="8.6" rx="1"/>
+                  <text class="m-pill m-pill--xs m-c" x="378.5" y="250.9">3D View1</text>
+                  <rect class="m-btn-bg" x="622.0" y="257.9" width="39.4" height="11.3" rx="1"/>
+                  <text class="m-tiny m-tiny--ink m-c" x="641.5" y="263.9">X(Width)</text>
+                  <rect class="m-btn-bg" x="662.5" y="257.9" width="39.4" height="11.3" rx="1"/>
+                  <text class="m-tiny m-tiny--ink m-c" x="682.0" y="263.9">Z min</text>
+                  <rect class="m-btn-bg" x="622.0" y="270.4" width="39.4" height="11.3" rx="1"/>
+                  <text class="m-tiny m-tiny--ink m-c" x="641.5" y="276.3">0</text>
+                  <rect class="m-btn-bg" x="662.5" y="270.4" width="39.4" height="11.3" rx="1"/>
+                  <text class="m-tiny m-tiny--ink m-c" x="682.0" y="276.3">0</text>
+                  <rect class="m-btn-bg" x="622.0" y="282.8" width="39.4" height="11.3" rx="1"/>
+                  <text class="m-tiny m-tiny--ink m-c" x="641.5" y="288.7">Y(Depth)</text>
+                  <rect class="m-btn-bg" x="662.5" y="282.8" width="39.4" height="11.3" rx="1"/>
+                  <text class="m-tiny m-tiny--ink m-c" x="682.0" y="288.7">Z Max</text>
+                  <rect class="m-btn-bg" x="622.0" y="295.2" width="39.4" height="11.3" rx="1"/>
+                  <text class="m-tiny m-tiny--ink m-c" x="641.5" y="301.1">0</text>
+                  <rect class="m-btn-bg" x="662.5" y="295.2" width="39.4" height="11.3" rx="1"/>
+                  <text class="m-tiny m-tiny--ink m-c" x="682.0" y="301.1">0</text>
+                  <rect class="m-btn-bg" x="622.0" y="307.6" width="39.4" height="11.3" rx="1"/>
+                  <text class="m-tiny m-tiny--ink m-c" x="641.5" y="313.6">Z(Height)</text>
+                  <rect class="m-chart-head" x="619.9" y="325.4" width="41.0" height="10.8" rx="2"/>
+                  <text class="m-pill m-pill--xs m-c" x="640.4" y="330.8">Zoom In</text>
+                  <rect class="m-chart-head" x="662.0" y="325.4" width="41.0" height="10.8" rx="2"/>
+                  <text class="m-pill m-pill--xs m-c" x="682.5" y="330.8">Zoom Out</text>
+                  <rect class="m-chart-head" x="619.9" y="337.9" width="41.0" height="10.8" rx="2"/>
+                  <text class="m-pill m-pill--xs m-c" x="640.4" y="343.3">Set View</text>
+                  <rect class="m-chart-head" x="662.0" y="337.9" width="41.0" height="10.8" rx="2"/>
+                  <text class="m-pill m-pill--xs m-c" x="682.5" y="343.3">Fixed View</text>
+                  <rect class="m-chart-head" x="619.9" y="350.3" width="41.0" height="10.8" rx="2"/>
+                  <text class="m-pill m-pill--xs m-c" x="640.4" y="355.7">Front View</text>
+                  <rect class="m-chart-head" x="662.0" y="350.3" width="41.0" height="10.8" rx="2"/>
+                  <text class="m-pill m-pill--xs m-c" x="682.5" y="355.7">Top View</text>
+                  <rect class="m-chart-head" x="619.9" y="362.7" width="41.0" height="10.8" rx="2"/>
+                  <text class="m-pill m-pill--xs m-c" x="640.4" y="368.1">Left View</text>
+                  <rect class="m-chart-head" x="662.0" y="362.7" width="41.0" height="10.8" rx="2"/>
+                  <text class="m-pill m-pill--xs m-c" x="682.5" y="368.1">Chart Init</text>
+                  <rect class="m-chart-head" x="619.9" y="375.1" width="41.0" height="10.8" rx="2"/>
+                  <text class="m-pill m-pill--xs m-c" x="640.4" y="380.5">Reversal</text>
+                  <rect class="m-chart-head" x="662.0" y="375.1" width="41.0" height="10.8" rx="2"/>
+                  <text class="m-pill m-pill--xs m-c" x="682.5" y="380.5">SAVE</text>
+                  <path class="m-drop" d="M392.0 414.0L478.4 370.8L586.4 392.4L500.0 435.6Z"/>
+                  <text class="m-tiny m-c" x="489.2" y="360.0">3D 높이 프로파일 뷰</text>
+                  <rect class="m-panel" x="362.8" y="442.1" width="340.2" height="104.8" rx="0"/>
+                  <rect class="m-cell" x="362.8" y="442.1" width="340.2" height="13.0" rx="0"/>
+                  <text class="m-tiny m-tiny--bold m-tiny--ink m-c" x="381.7" y="448.6">FRAME</text>
+                  <text class="m-tiny m-tiny--bold m-tiny--ink m-c" x="426.0" y="448.6">1</text>
+                  <text class="m-tiny m-tiny--bold m-tiny--ink m-c" x="476.8" y="448.6">2</text>
+                  <text class="m-tiny m-tiny--bold m-tiny--ink m-c" x="527.5" y="448.6">3</text>
+                  <text class="m-tiny m-tiny--bold m-tiny--ink m-c" x="578.3" y="448.6">4</text>
+                  <text class="m-tiny m-tiny--bold m-tiny--ink m-c" x="629.1" y="448.6">5</text>
+                  <text class="m-tiny m-tiny--bold m-tiny--ink m-c" x="678.7" y="448.6">6</text>
+                  <path class="m-grid" d="M362.8 455.0H703.0"/>
+                  <path class="m-grid" d="M362.8 465.8H703.0"/>
+                  <path class="m-grid" d="M362.8 476.6H703.0"/>
+                  <path class="m-grid" d="M362.8 487.4H703.0"/>
+                  <path class="m-grid" d="M362.8 498.2H703.0"/>
+                  <path class="m-grid" d="M362.8 509.0H703.0"/>
+                  <path class="m-grid" d="M362.8 519.8H703.0"/>
+                  <path class="m-grid" d="M362.8 530.6H703.0"/>
+                  <path class="m-grid" d="M400.6 455.0V541.4"/>
+                  <path class="m-grid" d="M451.4 455.0V541.4"/>
+                  <path class="m-grid" d="M502.2 455.0V541.4"/>
+                  <path class="m-grid" d="M552.9 455.0V541.4"/>
+                  <path class="m-grid" d="M603.7 455.0V541.4"/>
+                  <path class="m-grid" d="M654.4 455.0V541.4"/>
+                  <text class="m-tiny m-tiny--bold m-lv-key1 m-c" x="381.7" y="461.0">A</text>
+                  <text class="m-tiny m-tiny--bold m-tiny--ink m-c" x="426.0" y="461.0">100.00</text>
+                  <text class="m-tiny m-tiny--bold m-tiny--ink m-c" x="476.8" y="461.0">99.40</text>
+                  <text class="m-tiny m-tiny--bold m-tiny--ink m-c" x="527.5" y="461.0">98.80</text>
+                  <text class="m-tiny m-tiny--bold m-tiny--ink m-c" x="578.3" y="461.0">98.11</text>
+                  <text class="m-tiny m-tiny--bold m-tiny--ink m-c" x="629.1" y="461.0">99.35</text>
+                  <text class="m-tiny m-tiny--bold m-tiny--ink m-c" x="678.7" y="461.0">99.14</text>
+                  <text class="m-tiny m-tiny--bold m-lv-key2 m-c" x="381.7" y="471.8">P01</text>
+                  <text class="m-tiny m-tiny--bold m-tiny--ink m-c" x="426.0" y="471.8">100.000</text>
+                  <text class="m-tiny m-tiny--bold m-tiny--ink m-c" x="476.8" y="471.8">99.399</text>
+                  <text class="m-tiny m-tiny--bold m-tiny--ink m-c" x="527.5" y="471.8">98.753</text>
+                  <text class="m-tiny m-tiny--bold m-tiny--ink m-c" x="578.3" y="471.8">98.022</text>
+                  <text class="m-tiny m-tiny--bold m-tiny--ink m-c" x="629.1" y="471.8">99.351</text>
+                  <text class="m-tiny m-tiny--bold m-tiny--ink m-c" x="678.7" y="471.8">99.088</text>
+                  <text class="m-tiny m-tiny--bold m-lv-key2 m-c" x="381.7" y="482.6">P02</text>
+                  <text class="m-tiny m-tiny--bold m-tiny--ink m-c" x="426.0" y="482.6">100.000</text>
+                  <text class="m-tiny m-tiny--bold m-tiny--ink m-c" x="476.8" y="482.6">99.024</text>
+                  <text class="m-tiny m-tiny--bold m-tiny--ink m-c" x="527.5" y="482.6">98.121</text>
+                  <text class="m-tiny m-tiny--bold m-tiny--ink m-c" x="578.3" y="482.6">97.238</text>
+                  <text class="m-tiny m-tiny--bold m-tiny--ink m-c" x="629.1" y="482.6">98.957</text>
+                  <text class="m-tiny m-tiny--bold m-tiny--ink m-c" x="678.7" y="482.6">98.509</text>
+                  <text class="m-tiny m-tiny--bold m-lv-key3 m-c" x="381.7" y="493.4">H01</text>
+                  <text class="m-tiny m-tiny--bold m-lv-ngtext m-c" x="426.0" y="493.4">0.882</text>
+                  <text class="m-tiny m-tiny--bold m-tiny--ink m-c" x="476.8" y="493.4">0.878</text>
+                  <text class="m-tiny m-tiny--bold m-tiny--ink m-c" x="527.5" y="493.4">0.869</text>
+                  <text class="m-tiny m-tiny--bold m-tiny--ink m-c" x="578.3" y="493.4">0.860</text>
+                  <text class="m-tiny m-tiny--bold m-tiny--ink m-c" x="629.1" y="493.4">0.873</text>
+                  <text class="m-tiny m-tiny--bold m-tiny--ink m-c" x="678.7" y="493.4">0.869</text>
+                  <text class="m-tiny m-tiny--bold m-lv-key3 m-c" x="381.7" y="504.2">W02</text>
+                  <text class="m-tiny m-tiny--bold m-tiny--ink m-c" x="426.0" y="504.2">0.957</text>
+                  <text class="m-tiny m-tiny--bold m-tiny--ink m-c" x="476.8" y="504.2">0.962</text>
+                  <text class="m-tiny m-tiny--bold m-tiny--ink m-c" x="527.5" y="504.2">0.957</text>
+                  <text class="m-tiny m-tiny--bold m-tiny--ink m-c" x="578.3" y="504.2">0.957</text>
+                  <text class="m-tiny m-tiny--bold m-tiny--ink m-c" x="629.1" y="504.2">0.962</text>
+                  <text class="m-tiny m-tiny--bold m-tiny--ink m-c" x="678.7" y="504.2">0.962</text>
+                  <rect class="m-drop" x="22.6" y="553.3" width="149.0" height="34.6" rx="2"/>
+                  <rect class="m-lv-legend-bg" x="24.8" y="553.9" width="51.8" height="6.5" rx="0"/>
+                  <text class="m-tiny m-tiny--ink" x="26.4" y="557.1">INSPECTION</text>
+                  <rect class="m-btn-bg" x="27.0" y="565.2" width="44.3" height="20.5" rx="2"/>
+                  <text class="m-btn m-c" x="49.1" y="575.5">TEACH</text>
+                  <rect class="m-btn-bg" x="75.6" y="565.2" width="44.3" height="20.5" rx="2"/>
+                  <text class="m-btn m-c" x="97.7" y="575.5">TEST</text>
+                  <rect class="m-btn-bg" x="123.1" y="565.2" width="44.3" height="20.5" rx="2"/>
+                  <text class="m-btn m-c" x="145.2" y="575.5">PARA.</text>
+                  <rect class="m-drop" x="176.0" y="553.3" width="118.8" height="34.6" rx="2"/>
+                  <rect class="m-lv-legend-bg" x="178.2" y="553.9" width="32.4" height="6.5" rx="0"/>
+                  <text class="m-tiny m-tiny--ink" x="179.8" y="557.1">SCREEN</text>
+                  <rect class="m-btn-bg" x="180.3" y="565.2" width="34.6" height="20.5" rx="2"/>
+                  <text class="m-btn m-c" x="197.6" y="575.5">Z.IN</text>
+                  <rect class="m-btn-bg" x="219.2" y="565.2" width="33.5" height="20.5" rx="2"/>
+                  <text class="m-btn m-c" x="235.9" y="575.5">Z.OUT</text>
+                  <rect class="m-btn-bg" x="257.0" y="565.2" width="34.6" height="20.5" rx="2"/>
+                  <text class="m-btn m-c" x="274.3" y="575.5">Z.FIT</text>
+                  <rect class="m-drop" x="299.1" y="553.3" width="88.6" height="34.6" rx="2"/>
+                  <rect class="m-lv-legend-bg" x="301.3" y="553.9" width="32.4" height="6.5" rx="0"/>
+                  <text class="m-tiny m-tiny--ink" x="302.9" y="557.1">DEVICE</text>
+                  <rect class="m-btn-bg" x="303.4" y="565.2" width="37.8" height="20.5" rx="2"/>
+                  <text class="m-btn m-c" x="322.3" y="575.5">SAVE</text>
+                  <rect class="m-btn-bg" x="345.6" y="565.2" width="38.9" height="20.5" rx="2"/>
+                  <text class="m-btn m-c" x="365.0" y="575.5">OPEN</text>
+                  <rect class="m-drop" x="392.0" y="553.3" width="118.8" height="34.6" rx="2"/>
+                  <rect class="m-lv-legend-bg" x="394.2" y="553.9" width="32.4" height="6.5" rx="0"/>
+                  <text class="m-tiny m-tiny--ink" x="395.8" y="557.1">CAMERA</text>
+                  <rect class="m-btn-bg" x="396.3" y="565.2" width="52.9" height="20.5" rx="2"/>
+                  <text class="m-btn m-c" x="422.8" y="575.5">LIVE</text>
+                  <rect class="m-btn-bg" x="453.6" y="565.2" width="52.9" height="20.5" rx="2"/>
+                  <text class="m-btn m-c" x="480.0" y="575.5">STOP</text>
+                  <rect class="m-drop" x="515.1" y="553.3" width="183.6" height="34.6" rx="2"/>
+                  <rect class="m-lv-legend-bg" x="517.3" y="553.9" width="22.7" height="6.5" rx="0"/>
+                  <text class="m-tiny m-tiny--ink" x="518.9" y="557.1">MODE</text>
+                  <rect class="m-ok" x="520.5" y="565.2" width="52.9" height="20.5" rx="2"/>
+                  <text class="m-btn m-btn--on m-c" x="547.0" y="575.5">AUTO-RUN</text>
+                  <rect class="m-ng" x="578.8" y="565.2" width="52.9" height="20.5" rx="2"/>
+                  <text class="m-btn m-btn--on m-c" x="605.3" y="575.5">AUTO-STOP</text>
+                  <rect class="m-btn-bg" x="638.2" y="565.2" width="54.0" height="20.5" rx="2"/>
+                  <text class="m-btn m-c" x="665.2" y="575.5">EXIT</text>
+                </svg>
+                <figcaption class="mock-caption"><span>UI 목업 — 실제 화면을 바탕으로 다시 그린 자동 검사(AUTO RUN) 화면 (제품 이미지는 샘플 자리표시, 수치는 예시)</span><button class="zoom-button" type="button">크게 보기 <span aria-hidden="true">⤢</span></button></figcaption>
+              </figure>
+            </div>
+            <ul class="project-points">
+              <li><strong>치수 측정(Measure)</strong>: 흑↔백 전환 기반 엣지 검출
+                <span class="point-sub">픽셀과 주변 픽셀(기본 5px)의 차이가 설정값보다 크면 엣지 후보로 두고, 후보가 연속으로 설정 개수를 넘으면 엣지로 확정합니다. 기준 길이는 스크린과 가로·세로 방향에 따라 따로 둡니다.</span></li>
+              <li><strong>요약표 2종</strong>: 누적형 Summary 1과 실시간 Summary 2
+                <span class="point-sub">우클릭 팝업인 Summary 1은 검사할 때만 현재 스크린 기준으로 쌓이고 100행을 넘으면 가장 오래된 행부터 지웁니다. 우하단 고정 Summary 2는 테스트·검사 때만 갱신하고, 파라미터의 열 개수에 맞춰 표의 열을 다시 만듭니다.</span></li>
+              <li><strong>All Info 파라미터 창</strong> 신규 설계
+                <span class="point-sub">PKG별로 하나씩만 설정할 수 있어 보기 어렵다는 고객사 의견을 받아, 스크린의 검사 구성에 맞춰 Pattern·Brightness·Measure 목록을 동적으로 만들었습니다. 개별 저장(SETTING)과 1번 PKG 기준 일괄 저장(ALL SET)을 지원합니다.</span></li>
+              <li><strong>Result 창</strong>: 불량 종류뿐 아니라 불량이 난 영역(인덱스)까지 집계, RESET으로 전체 초기화</li>
+            </ul>
+            <div class="tags"><span>C++</span><span>MFC</span><span>Machine Vision</span><span>Edge Detection</span><span>ListCtrl</span></div>
+          </div>
+          <span class="project-link project-link--private">사내 프로젝트</span>
+        </article>
       </div>
 
       <div class="project-list project-panel" role="tabpanel" id="panel-lms" aria-labelledby="tab-lms" data-count="07" hidden>
@@ -1643,8 +2013,9 @@
                 <ol class="skill-steps">
                   <li>MFC 기반 Sliding 검사 서버·클라이언트 유지보수</li>
                   <li>측정 처리·통신 기능 추가</li>
+                  <li>비전 검사 치수 측정(엣지 검출) 로직 작업</li>
                 </ol>
-                <p class="skill-projects"><span class="skill-projects-label">Project</span><span>Sliding Master / Client</span><span>LiarGame</span><span>SmartHome</span><span>MFC_CanScan</span></p>
+                <p class="skill-projects"><span class="skill-projects-label">Project</span><span>Sliding Master / Client</span><span>LVISION</span><span>LiarGame</span><span>SmartHome</span><span>MFC_CanScan</span></p>
               </dd>
             </div>
             <div>
@@ -1697,8 +2068,9 @@
                 <ol class="skill-steps">
                   <li>대화상자 기반 UI 개발</li>
                   <li>서버·클라이언트 공통 코드를 Shared 모듈로 정리</li>
+                  <li>ListCtrl 동적 생성으로 요약표·파라미터·불량 집계 창 설계</li>
                 </ol>
-                <p class="skill-projects"><span class="skill-projects-label">Project</span><span>Sliding Master / Client</span><span>MFC_CanScan</span></p>
+                <p class="skill-projects"><span class="skill-projects-label">Project</span><span>Sliding Master / Client</span><span>LVISION</span><span>MFC_CanScan</span></p>
               </dd>
             </div>
             <div>

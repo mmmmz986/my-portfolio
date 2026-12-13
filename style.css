@@ -1747,3 +1747,24 @@ a {
   border: 0;
   letter-spacing: 0.06em;
 }
+
+/* LVISION 화면 목업 */
+.m-lv-light { fill: #f4f5f7; }
+.m-lv-idle { fill: var(--line); }
+.m-lv-legend-bg { fill: var(--bg); }
+.m-lv-roi { fill: none; stroke: #3b6ff5; stroke-width: 0.9; }
+.m-lv-cross { stroke: #5ee1ff; stroke-width: 0.7; stroke-dasharray: 3 2; }
+.m-lv-cross--dash { stroke-dasharray: 5 2 1 2; }
+.m-lv-tool { fill: #3b6ff5; opacity: 0.75; }
+.m-lv-pos { fill: #16a34a; font-family: var(--sans); font-size: 10px; font-weight: 800; }
+.m-lv-run { font-size: 24px; letter-spacing: 0.08em; }
+.m-lv-ring { fill: none; }
+.m-lv-ring--ok { stroke: #22a861; }
+.m-lv-ring--ng { stroke: #e5484d; }
+.m-lv-key1 { fill: #8b5cf6; }
+.m-lv-key2 { fill: #0ea5c6; }
+.m-lv-key3 { fill: #f08a24; }
+.m-lv-ngtext { fill: #e5484d; }
+.m-lv-sample { fill: none; stroke: #9aa3af; stroke-width: 0.8; stroke-dasharray: 3 2; }
+.m-lv-sample--dark { stroke: #6b7280; }
+.m-lv-sample-text--dark { fill: #9aa3af; }
