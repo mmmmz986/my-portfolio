@@ -901,6 +901,19 @@ a {
   font-size: 0.8em;
 }
 
+.project-points strong {
+  color: var(--text);
+  font-weight: 700;
+}
+
+.project-points .point-sub {
+  display: block;
+  margin-top: 0.15rem;
+  color: var(--muted);
+  font-size: 0.8rem;
+  line-height: 1.7;
+}
+
 .tab-list--sub {
   margin-top: 1.4rem;
   margin-bottom: 1rem;
@@ -1355,6 +1368,22 @@ a {
   stroke-width: 1;
 }
 
+.d-group {
+  fill: var(--accent-soft);
+  fill-opacity: 0.45;
+  stroke: var(--accent);
+  stroke-width: 1.5;
+  stroke-dasharray: 6 4;
+}
+
+.project-diagram .d-group-label {
+  fill: var(--accent);
+  font-family: var(--sans);
+  font-size: 11px;
+  font-weight: 600;
+  text-anchor: start;
+}
+
 .d-box--accent {
   fill: var(--accent-soft);
   stroke: var(--accent);
@@ -1557,6 +1586,7 @@ a {
 }
 
 @media (max-width: 680px) {
+
   html {
     scroll-padding-top: 70px;
   }
