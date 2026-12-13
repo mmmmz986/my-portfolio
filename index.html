@@ -2384,6 +2384,13 @@
     <section class="skills-section section-shell" id="skills">
       <div class="section-heading">
         <h2 class="section-title"><span class="section-index">02 /</span> SKILLS</h2>
+        <div class="skill-showcase" aria-hidden="true">
+          <div class="skill-showcase-bar">
+            <span class="skill-showcase-title"></span>
+            <span class="skill-showcase-count"></span>
+          </div>
+          <ul class="skill-showcase-grid"></ul>
+        </div>
       </div>
       <div class="skill-content">
         <div class="tab-list" role="tablist" aria-label="기술 분류">
@@ -2729,6 +2736,30 @@
           });
         });
       });
+
+      const showcase = document.querySelector('.skill-showcase');
+      const skillTabList = document.querySelector('.skill-content > .tab-list');
+
+      const renderShowcase = () => {
+        const activeTab = skillTabList.querySelector('.tab.is-active');
+        const panel = document.getElementById(activeTab.getAttribute('aria-controls'));
+        const items = Array.from(panel.querySelectorAll('.skill-list dt'));
+        showcase.querySelector('.skill-showcase-title').textContent = activeTab.textContent;
+        showcase.querySelector('.skill-showcase-count').textContent = String(items.length).padStart(2, '0');
+        showcase.querySelector('.skill-showcase-grid').replaceChildren(...items.map((dt) => {
+          const tile = document.createElement('li');
+          const icon = dt.querySelector('.skill-icon').cloneNode(true);
+          if (icon.tagName === 'IMG') icon.loading = 'eager';
+          const name = document.createElement('span');
+          name.textContent = dt.querySelector('span').textContent;
+          tile.append(icon, name);
+          return tile;
+        }));
+      };
+
+      renderShowcase();
+      skillTabList.addEventListener('click', () => queueMicrotask(renderShowcase));
+      skillTabList.addEventListener('keydown', () => queueMicrotask(renderShowcase));
 
       const zoomDialog = document.querySelector('.zoom-dialog');
       const zoomBody = zoomDialog.querySelector('.zoom-dialog-body');
